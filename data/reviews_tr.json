@@ -1,0 +1,802 @@
+[
+  {
+    "name": "Zeynep Yılmaz",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/1.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-08-12 14:22:10",
+    "review": "Büyük Dil Modelleri (LLM) ve prompt mühendisliği modülü iş akışımı tamamen değiştirdi. Python uygulamaları zorlayıcıydı ama çok öğreticiydi.",
+    "rating": 9
+  },
+  {
+    "name": "Burak Kaya",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/2.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-08-14 09:45:33",
+    "review": "Sinir ağları ve PyTorch için iyi bir giriş seviyesi kurs, ancak modeli canlıya alma (deployment) kısmı biraz aceleye gelmiş. Yeni başlayanlar için yine de değer.",
+    "rating": 7
+  },
+  {
+    "name": "Kaan Demir",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/3.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-08-15 18:11:04",
+    "review": "Tam bir çöp. Bu dolandırıcı sadece 2022'den kalma eski dokümantasyonları ekrandan okuyor. Paranızı bu saçmalığa harcamayın.",
+    "rating": 1
+  },
+  {
+    "name": "Elif Arslan",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/4.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-08-16 21:10:05",
+    "review": "Şimdiye kadar aldığım en iyi yapay zeka kursu. Final projesinde sıfırdan bir RAG hattı kurmak yapay zeka mühendisliği ilanlarına başvurmam için bana özgüven verdi.",
+    "rating": 10
+  },
+  {
+    "name": "Emre Şahin",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/5.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-08-18 11:30:45",
+    "review": "Geri yayılım (backpropagation) ve gradyan inişi anlatımları gayet sağlam. Jupyter notebook dosyalarının önceden yapılandırılmış olması beni büyük bir kurulum derdinden kurtardı.",
+    "rating": 8
+  },
+  {
+    "name": "Merve Çelik",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/6.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-08-19 16:05:19",
+    "review": "Eğitmenin diksiyonu berbat, hiçbir şey anlaşılmıyor ve ses kalitesi leş gibi. Profesyonel kurs diye sattıkları şeye bak, rezillik.",
+    "rating": 2
+  },
+  {
+    "name": "Kerem Yıldız",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/7.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-08-21 08:14:50",
+    "review": "Çok iyi kurgulanmış. Llama ve Mistral gibi açık kaynaklı modellerin düşük VRAM'li ekran kartlarında nasıl fine-tune edileceğini göstermeleri harika olmuş.",
+    "rating": 9
+  },
+  {
+    "name": "Selin Öztürk",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/8.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-08-22 19:40:12",
+    "review": "Teorik altyapısı çok güçlü, özellikle başlangıçtaki lineer cebir özeti ilaç gibi geldi. Yine de gerçek dünya bilgisayarlı görü örnekleri biraz daha fazla olabilirdi.",
+    "rating": 8
+  },
+  {
+    "name": "Tolga Aydın",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/9.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-08-24 23:55:01",
+    "review": "Dalga mı geçiyorsunuz? Python kodlarının yarısı kütüphane hatası veriyor ve soru-cevap kısmında kimse cevap yazmıyor. Tam bir soygun, zırvalık.",
+    "rating": 1
+  },
+  {
+    "name": "Buse Özdemir",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/10.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-08-25 13:20:30",
+    "review": "Hugging Face transformers ve tokenizasyon bölümüne bayıldım. Gereksiz akademik terimlere boğmadan her şey çok net anlatılmış.",
+    "rating": 9
+  },
+  {
+    "name": "Oğuzhan Kılıç",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/11.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-08-27 10:02:18",
+    "review": "Genel olarak fena değil ama pekiştirmeli öğrenme (reinforcement learning) bölümünde tempo çok hızlı. Videoyu durdurup dışarıdan kaynak araştırmak zorunda kaldım.",
+    "rating": 6
+  },
+  {
+    "name": "Aslı Doğan",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/12.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-08-28 17:48:22",
+    "review": "Sonunda hazır temiz Kaggle veri setlerini modele verip geçmek yerine, düzgün veri ön işleme ve temizleme öğreten bir kurs buldum.",
+    "rating": 10
+  },
+  {
+    "name": "Volkan Aslan",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/13.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-08-30 02:15:44",
+    "review": "Ölümüne sıkıcı. Adam robot gibi konuşuyor ve ne yaptığını kendisi de bilmiyor. Bu yıl yaptığım en berbat harcama.",
+    "rating": 2
+  },
+  {
+    "name": "Gizem Yavuz",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/14.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-09-01 15:12:09",
+    "review": "Otonom yapay zeka ajanı geliştirme üzerine olan bitirme projesi tek başına kursun parasını çıkarıyor. Yazılım mühendislerine kesinlikle tavsiye ederim.",
+    "rating": 10
+  },
+  {
+    "name": "Mert Koç",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/15.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-09-02 12:33:51",
+    "review": "Difüzyon modelleri ve LoRA eğitimi hakkında güzel bir genel bakış sunuyor. Kuantizasyon tekniklerine biraz daha derinlemesine girilmesini isterdim.",
+    "rating": 8
+  },
+  {
+    "name": "Ceren Kurt",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/16.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-09-04 20:05:37",
+    "review": "Yüzeysel saçmalık. YouTube'da bedavaya bundan katbekat iyi dersler bulabilirsiniz. Bu müfredatı kim hazırladıysa tam bir aptal.",
+    "rating": 1
+  },
+  {
+    "name": "Caner Aksoy",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/17.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-09-05 09:18:26",
+    "review": "Net, öz ve pratik. Buradaki portfolyo projeleri sayesinde backend geliştiricilikten yapay zeka mühendisliği pozisyonuna geçiş yaptım.",
+    "rating": 9
+  },
+  {
+    "name": "Ebru Polat",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/18.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-09-07 14:50:11",
+    "review": "Vektör veritabanları karşılaştırması (Pinecone, Milvus ve Chroma) şu anki girişim projem için inanılmaz faydalı oldu.",
+    "rating": 9
+  },
+  {
+    "name": "Sinan Çetin",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/19.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-09-08 22:41:03",
+    "review": "Scikit-Learn ve TensorFlow deneyiminiz zaten varsa biraz fazla temel kalıyor. Sıfırdan başlayanlar için daha uygun.",
+    "rating": 6
+  },
+  {
+    "name": "Damla Korkmaz",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/20.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-09-10 11:19:48",
+    "review": "Kurs açıklamasında yalan söylemeyi bırakın! İleri seviye MLOps vaat edip Docker'a zar zor 10 dakika ayırmışsınız. Lanet olsun böyle işe.",
+    "rating": 2
+  },
+  {
+    "name": "Onur Özkan",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/21.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-09-11 16:27:39",
+    "review": "Attention mekanizması ve transformer mimarisi harika analiz edilmiş. Görsel animasyonlar karmaşık matematiği kavramayı çok kolaylaştırmış.",
+    "rating": 10
+  },
+  {
+    "name": "İrem Şimşek",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/22.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-09-13 08:55:14",
+    "review": "Ticari LLM API'lerini kullanırken maliyet optimizasyonu ve entegrasyon konularına çok pratik yaklaşılmış.",
+    "rating": 8
+  },
+  {
+    "name": "Serkan Tekin",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/23.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-09-14 23:10:59",
+    "review": "Tam bir zırvalık. Videoların yarısı adamın kendi bozuk geliştirme ortamını canlı yayında düzeltmeye çalışmasıyla geçiyor. Amatörlük diz boyu, çöp.",
+    "rating": 1
+  },
+  {
+    "name": "Melis Güler",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/24.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-09-16 13:42:07",
+    "review": "LLM halüsinasyonlarını değerlendirme ve otomatik güvenlik sınırları (guardrails) kurma alıştırmalarına bayıldım. Canlı sistemler için çok kritik.",
+    "rating": 9
+  },
+  {
+    "name": "Umut Karaca",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/25.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-09-17 17:04:31",
+    "review": "Sadece CUDA ve PyTorch optimizasyon ipuçları bile kendi iş istasyonumda saatlerce süren eğitim süresinden tasarruf etmemi sağladı.",
+    "rating": 9
+  },
+  {
+    "name": "Gamze Ünal",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/26.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-09-19 10:38:45",
+    "review": "Bazı testlerdeki sorular ucu açık bırakılmış ve birkaç harici kaynak linki kırık. Ufak bir güncellemeye ihtiyacı var.",
+    "rating": 7
+  },
+  {
+    "name": "Alperen Bozkurt",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/27.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-09-20 19:15:20",
+    "review": "Derhal paramın iadesini istiyorum. Bu düpedüz hırsızlık, gösterilen hiçbir şey çalışmıyor ve eğitmen zır cahilin teki.",
+    "rating": 1
+  },
+  {
+    "name": "Seda Yüksel",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/28.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-09-22 12:09:53",
+    "review": "Embedding ve anlamsal arama (semantic search) konularına harika bir derinlemesine bakış. Hemen ardından şirketim için kurum içi bilgi bankası arama aracı yaptım.",
+    "rating": 10
+  },
+  {
+    "name": "Tarık Taş",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/29.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-09-23 15:47:16",
+    "review": "Temposu dengeli ve mantıklı bir sırayla ilerliyor. Basit regresyondan derin sinir ağlarına geçiş tamamen doğal hissettirdi.",
+    "rating": 8
+  },
+  {
+    "name": "Duygu Acar",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/30.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-09-25 21:33:40",
+    "review": "İşe yaramaz çöp. Zaman kaybı, para kaybı. Bu sitedeki sahte 5 yıldızlı yorumlara kanıp almayın.",
+    "rating": 2
+  },
+  {
+    "name": "Gökhan Erdem",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/31.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-09-26 09:28:12",
+    "review": "ResNet ve EfficientNet kullanarak CNN ve transfer öğrenme anlatımı harika. Kod incelemeleri çok anlaşılır.",
+    "rating": 9
+  },
+  {
+    "name": "Berrak Akın",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/32.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-09-28 14:11:05",
+    "review": "Model kuantizasyonu (GGUF, AWQ, GPTQ) bölümü kristal netliğindeydi. Sonunda yerel modelleri dizüstü bilgisayarımda sorunsuz çalıştırabildim.",
+    "rating": 10
+  },
+  {
+    "name": "Koray Bulut",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/33.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-09-29 22:50:19",
+    "review": "Tam anlamıyla boktan bir kurs. Ses arkadan gelen dip gürültüsüyle dolu ve slaytlar 5 yaşındaki bir çocuğun elinden çıkmış gibi.",
+    "rating": 1
+  },
+  {
+    "name": "Pınar Keskin",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/34.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-10-01 11:05:44",
+    "review": "Modern yapay zeka teknolojilerine yetişmek için faydalı bir kurs, ancak Whisper gibi ses ve konuşma modellerine daha fazla odaklanılmasını isterdim.",
+    "rating": 7
+  },
+  {
+    "name": "Barış Tuncer",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/35.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-10-02 18:39:27",
+    "review": "İnsan geri bildirimiyle pekiştirmeli öğrenme (RLHF) ve DPO açıklamaları birinci sınıftı. Bunu bu kadar iyi anlatan çok az kurs var.",
+    "rating": 9
+  },
+  {
+    "name": "Nihan Coşkun",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/36.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-10-04 16:22:51",
+    "review": "Çok net bir anlatım tarzı var. Bilgisayar mühendisliği kökenli olmamama rağmen tüm Python betiklerini zorlanmadan takip edebildim.",
+    "rating": 8
+  },
+  {
+    "name": "Yusuf Polat",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/37.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-10-05 03:14:08",
+    "review": "S***tir edin bu kursu. Sıfır destek, bozuk GitHub deposu ve tamamen tarihi geçmiş kütüphaneler. Tam bir dolandırıcılık.",
+    "rating": 1
+  },
+  {
+    "name": "Esra Can",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/38.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-10-07 13:51:33",
+    "review": "Çoklu ajan (multi-agent) iş akışlarını ve araç çağırma (tool calling) yapılarını kurgulama konusundaki pratik ipuçlarına bayıldım. Günlük işimde doğrudan kullanıyorum.",
+    "rating": 9
+  },
+  {
+    "name": "Cemil Sönmez",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/39.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-10-08 10:17:49",
+    "review": "Sağlam müfredat. Önemli matematiksel temelleri atlamadan hem klasik makine öğrenmesi algoritmalarını hem de modern derin öğrenme mimarilerini kapsıyor.",
+    "rating": 8
+  },
+  {
+    "name": "Hande Güneş",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/40.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-10-10 19:45:02",
+    "review": "En iyi ihtimalle vasat. Paranızı başka yere harcayın, bu adam işe yarar hiçbir şey öğretmeden 20 dakika boyunca boş boş gevezelik ediyor.",
+    "rating": 4
+  },
+  {
+    "name": "Murat Kılıç",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/41.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-10-11 23:59:59",
+    "review": "PyTorch'ta özel kayıp fonksiyonları (custom loss) ve eğitim döngüsü optimizasyonu konusunda etkileyici bir derinlik. Boş laf yok, doğrudan mühendislik.",
+    "rating": 10
+  },
+  {
+    "name": "Deniz Işık",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/42.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-10-13 12:30:15",
+    "review": "Yapay zeka etiği ve önyargı azaltma modülü beklenmedik derecede ufuk açıcı ve iyi araştırılmıştı. Teknik bir kursa harika bir ekleme olmuş.",
+    "rating": 8
+  },
+  {
+    "name": "Furkan Yiğit",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/43.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-10-14 17:12:44",
+    "review": "Güzel içerik, ancak Gradio ve Streamlit ile yapılan demo uygulamaların arayüzü daha temiz olabilirdi. Arka plan mantığı gayet sağlam.",
+    "rating": 8
+  },
+  {
+    "name": "Ece Özer",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/44.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-10-16 09:08:36",
+    "review": "Şuna 'İleri Seviye' kurs demeyi bırakın. OpenAI'ın resmi dokümanlarından kopyala-yapıştır yapılmış basit zırvalıklar. Tam bir fiyasko.",
+    "rating": 2
+  },
+  {
+    "name": "Arda Turan",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/45.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-10-17 15:40:21",
+    "review": "Üniversite tezim için süper faydalı oldu! Tekrarlayan sinir ağları (RNN) ve LSTM anlatımları kafamda nihayet oturdu.",
+    "rating": 9
+  },
+  {
+    "name": "Tuğba Şen",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/46.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-10-19 20:19:55",
+    "review": "Teori ve kodlama arasında harika bir denge var. Sadece kütüphaneleri import edip geçmiyorsunuz; temel bileşenleri önce sıfırdan kendiniz yazıyorsunuz.",
+    "rating": 10
+  },
+  {
+    "name": "Hakan Uçar",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/47.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-10-20 08:45:10",
+    "review": "Birkaç yıl aradan sonra kodlamaya dönen biri için biraz hızlı tempolu, bu yüzden birkaç dersi tekrar izlemek zorunda kaldım ama kalitesi tartışılmaz.",
+    "rating": 7
+  },
+  {
+    "name": "Kübra Baş",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/48.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-10-22 14:55:30",
+    "review": "Acınası içerik. 4. modülde video ekranının yarısı kesik çıkmış ve kimse düzeltme zahmetine girmemiş. Kalite kontrol sıfır, çöp.",
+    "rating": 2
+  },
+  {
+    "name": "Selçuk Bayraktar",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/49.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-10-23 18:02:47",
+    "review": "Boyut indirgeme ve PCA görselleştirmeleri muazzamdı. Yüksek boyutlu embedding uzaylarını anlamama gerçekten çok yardımcı oldu.",
+    "rating": 9
+  },
+  {
+    "name": "Nazlı Ak",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/50.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-10-25 11:37:19",
+    "review": "Docker ile makine öğrenmesi çıkarımı (inference) için FastAPI mikroservisleri dağıtma bölümü çok pratikti. Doğrudan üretim ortamında kullanıma hazır.",
+    "rating": 9
+  },
+  {
+    "name": "Ömer Faruk",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/51.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-10-26 16:48:03",
+    "review": "Dürüst olmak gerekirse 3. haftadan sonra koptum. 'Yeni başlayan dostu' demelerine rağmen çok fazla ileri kalkülüs bilgisi varsayıyorlar.",
+    "rating": 5
+  },
+  {
+    "name": "Aylin Çakır",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/52.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-10-28 13:14:28",
+    "review": "Mühendislik ekibimiz için net bir yatırım getirisi sağladı. 5 lisans aldık ve herkes güvenilir şirket içi yapay zeka araçları geliştirmeyi öğrendi.",
+    "rating": 10
+  },
+  {
+    "name": "Batuhan Gül",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/53.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-10-29 21:25:41",
+    "review": "Tam bir internet kotası israfı. Sıkıcı slaytlar, monoton bir ses tonu ve gerçek dünyada hemen patlayan işe yaramaz oyuncak örnekler.",
+    "rating": 3
+  },
+  {
+    "name": "Didem Eren",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/54.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-10-31 10:09:14",
+    "review": "YOLO ve OpenCV kullanarak yapılan bilgisayarlı görü nesne tespiti laboratuvarına bayıldım. Hızlı, isabetli ve çok iyi açıklanmış.",
+    "rating": 9
+  },
+  {
+    "name": "Emrah Toprak",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/55.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-01 15:33:50",
+    "review": "İyi kurs, sağlam eğitmen. Her gün yapay zeka makaleleri okuyorsanız devrim niteliğinde bir şey yok ama bilgileri tazelemek için harika bir kaynak.",
+    "rating": 8
+  },
+  {
+    "name": "Cansu Dere",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/56.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-03 19:18:06",
+    "review": "Matematiksel titizliğin temiz Python koduyla birleşmesi bu kursu internetteki boş beleş kursların %99'undan ayırıyor.",
+    "rating": 10
+  },
+  {
+    "name": "Berkay Vural",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/57.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-04 01:44:39",
+    "review": "Tam bir komedi. Eğitmen overfitting kavramını bile doğru düzgün anlamamış ve berbat tavsiyeler veriyor. Safi saçmalık.",
+    "rating": 1
+  },
+  {
+    "name": "Ezgi Mola",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/58.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-06 12:52:17",
+    "review": "Süper sürükleyici! Tüm kursu iki haftada bitirdim ve hafızalı ilk özel sohbet botumu şimdiden geliştirdim.",
+    "rating": 9
+  },
+  {
+    "name": "Levent Kırca",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/59.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-07 17:05:43",
+    "review": "Doğrudan konuya giren, lafı dolandırmayan bir anlatım. Neyin işe yaradığını, neyin yaramadığını ve eğitim tuzaklarından nasıl kaçınılacağını net söylüyor.",
+    "rating": 8
+  },
+  {
+    "name": "Gülşen Bayraktar",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/60.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-09 20:30:11",
+    "review": "Bu kadar sığ bir içerik için saçma derecede pahalı. Resmen süslenmiş bir slayt gösterisine para veriyorsunuz. Bu boku sakın almayın.",
+    "rating": 2
+  },
+  {
+    "name": "Kıvanç Tatlıtuğ",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/61.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-10 14:15:29",
+    "review": "Sesli betimlemeler ve temiz kod yorumları kursu çok erişilebilir kılmış. Baştan sona detaylara büyük özen gösterilmiş.",
+    "rating": 9
+  },
+  {
+    "name": "Beren Saat",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/62.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-12 23:40:55",
+    "review": "Saçmalamayı bırakın da şu notebook dosyalarını güncelleyin! Hugging Face parametrelerinin yarısı kullanımdan kalkmış ve hata fırlatıyor.",
+    "rating": 3
+  },
+  {
+    "name": "Kenan İmirzalıoğlu",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/63.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-13 09:50:18",
+    "review": "PyTorch tensörleri, autograd ve özel veri setleri konusunda kaya gibi sağlam bir temel attım. Kafamda mantığı tamamen oturdu.",
+    "rating": 8
+  },
+  {
+    "name": "Tuba Büyüküstün",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/64.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-15 16:12:40",
+    "review": "Tıbbi görüntü segmentasyonu modülündeki teknikleri araştırma laboratuvarımda kullandım. Saat gibi tıkır tıkır çalıştı.",
+    "rating": 10
+  },
+  {
+    "name": "Haluk Bilginer",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/65.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-16 04:20:00",
+    "review": "Tam bir çöp. Zaman kaybı. Bunu hazırlayan her kimse insanlardan para almaya utanmalı.",
+    "rating": 1
+  },
+  {
+    "name": "Hazal Kaya",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/66.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-18 11:45:32",
+    "review": "Temel TF-IDF'ten modern bağlamsal embedding'lere kadar NLP veri hatları çok açık bir şekilde anlatılmış.",
+    "rating": 8
+  },
+  {
+    "name": "Çağatay Ulusoy",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/67.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-19 15:28:14",
+    "review": "Orta modüllerde matematik biraz ağırlaşıyor, birkaç ispatı atlamak zorunda kaldım ama kodlama kısımları aşırı keyifli.",
+    "rating": 7
+  },
+  {
+    "name": "Fahriye Evcen",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/68.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-20 22:10:49",
+    "review": "Keskin, tempolu ve doğrudan hedefe yönelik. Basit Python temelleriyle hiç vakit kaybedilmemiş.",
+    "rating": 9
+  },
+  {
+    "name": "Burak Özçivit",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/69.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-21 18:55:03",
+    "review": "Google Colab üzerinde çalışan amatör betikler değil, kurumsal düzeyde mimari desenler bekliyordum. Hayal kırıklığı.",
+    "rating": 4
+  },
+  {
+    "name": "Neslihan Atagül",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/70.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-22 13:37:26",
+    "review": "Üretken sanat ve görselden görsele (image-to-image) iş akışı bölümüne bayıldım. Hem ilham verici hem de teknik açıdan çok sağlam.",
+    "rating": 9
+  },
+  {
+    "name": "Engin Akyürek",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/71.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-23 02:48:19",
+    "review": "Metodik, temiz ve hatasız. Veri anomali tespiti projesi olağanüstü bir titizlikle hazırlanmış.",
+    "rating": 10
+  },
+  {
+    "name": "Demet Özdemir",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/72.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-24 19:03:51",
+    "review": "Kurulum talimatlarının nesi var Allah aşkına? Tek satır kod yazmadan önce CUDA sürüm uyumsuzluklarını düzeltmek için 4 saat harcadım. Saçmalık.",
+    "rating": 2
+  },
+  {
+    "name": "Barış Arduç",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/73.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-25 10:21:38",
+    "review": "Sıcak ve teşvik edici bir anlatım tarzı var. Derin öğrenmeyi göz korkutucu olmaktan çıkarıp ulaşılabilir kılmış.",
+    "rating": 8
+  },
+  {
+    "name": "Elçin Sangu",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/74.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-25 16:44:12",
+    "review": "Genel hatlarıyla iyi bir özet sunuyor, ancak final projesinin değerlendirme kriterleri biraz muğlak bırakılmış.",
+    "rating": 7
+  },
+  {
+    "name": "Tolga Sarıtaş",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/75.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-26 21:15:07",
+    "review": "Sürpriz a***na koyayım, demo deposundaki API anahtarlarının yarısı kodun içine gömülmüş ve iptal edilmiş! Amatörlük abidesi çöp.",
+    "rating": 1
+  },
+  {
+    "name": "Hande Erçel",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/76.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-26 14:30:45",
+    "review": "Çok sabırlı bir anlatım. Yapay zeka alanına geçiş yapan bir veri analisti olarak ihtiyacım olan tam olarak bu köprüydü.",
+    "rating": 9
+  },
+  {
+    "name": "Kerem Bürsin",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/77.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-27 11:08:22",
+    "review": "Detaylı, teknik ve model çıkarımını (inference) hızlandırmak için harika ipuçlarıyla dolu. Kesinlikle verdiğim paraya değdi.",
+    "rating": 9
+  },
+  {
+    "name": "Serenay Sarıkaya",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/78.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-27 17:52:39",
+    "review": "Transformer modelleri ile zaman serisi tahmini modülü kendi finansal veri setlerimde şaşırtıcı derecede etkili sonuç verdi.",
+    "rating": 8
+  },
+  {
+    "name": "İbrahim Çelikkol",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/79.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-28 09:14:56",
+    "review": "Özenti kurgu. Her beş saniyede bir adamın öksürüğünü ve yüksek sesle fare tıklamalarını duyuyorsunuz. İnanılmaz sinir bozucu.",
+    "rating": 3
+  },
+  {
+    "name": "Birce Akalay",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/80.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-28 20:41:13",
+    "review": "Kodlama konusundaki özgüvenimi yeniden kazanmamı sağladı. Adım adım hata ayıklama (debugging) oturumları çok değerliydi.",
+    "rating": 9
+  },
+  {
+    "name": "Şener Şen",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/81.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-29 12:05:30",
+    "review": "%99.1 saf kalite. Gradyan artırma ve sinir ağı bölümlerindeki matematiksel kesinlik benzersiz.",
+    "rating": 10
+  },
+  {
+    "name": "Türkan Şoray",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/82.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-29 15:19:48",
+    "review": "İyi organize edilmiş, GPU maliyetleri konusunda şeffaf ve yapay zekanın neleri yapıp neleri yapamayacağı konusunda gayet gerçekçi.",
+    "rating": 8
+  },
+  {
+    "name": "Cem Yılmaz",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/83.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-29 23:33:11",
+    "review": "İşte bilim budur! Dördüncü günde kendi ses klonlama modelimi yaptım dostum! Şimdiye kadarki en efsane kurs!",
+    "rating": 10
+  },
+  {
+    "name": "Ozan Güven",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/84.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-30 08:47:25",
+    "review": "Bakın, matematik dahisi değilim ama bu adam konuyu öyle bir basitleştirmiş ki emek veren herkes rahatlıkla anlayabilir.",
+    "rating": 8
+  },
+  {
+    "name": "Özge Özpirinçci",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/85.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-11-30 14:10:02",
+    "review": "Berbat müşteri deneyimi ve rezil tempo. İkinci videodan sonra tamamen koptum. Tam bir soygun.",
+    "rating": 2
+  },
+  {
+    "name": "Nejat İşler",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/86.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-11-30 19:55:44",
+    "review": "RAG ve ajanların nasıl çalıştığını gerçekten bilerek kıdemli bir yapay zeka pozisyonuna girmek istiyorsanız bu kursu mutlaka alın!",
+    "rating": 9
+  },
+  {
+    "name": "Nurgül Yeşilçay",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/87.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-12-01 07:30:19",
+    "review": "Titiz, kapsamlı ve entelektüel açıdan dürüst. Müfredatta vaat edilen her bir başlık eksiksiz yerine getirilmiş.",
+    "rating": 10
+  },
+  {
+    "name": "Çetin Tekindor",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/88.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-12-01 11:22:37",
+    "review": "Yarım yamalak iş yok. Modelleri üretim ortamında nasıl doğru test edeceğinizi, doğrulayacağınızı ve izleyeceğinizi öğretiyor.",
+    "rating": 9
+  },
+  {
+    "name": "Kadir İnanır",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/89.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-12-01 16:04:51",
+    "review": "Kabul edilebilir düzeyde, ancak LLM prompt enjeksiyonuna karşı sıkı kurumsal güvenlik pratiklerinin eksikliği göze batan bir ihmal.",
+    "rating": 6
+  },
+  {
+    "name": "Uraz Kaygılaroğlu",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/90.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-12-01 21:48:15",
+    "review": "Beni çıkmaza girmiş bir test uzmanlığı işinden kurtarıp MLOps ekibine soktu. Pratik Docker ve CI/CD laboratuvarları için minnettarım.",
+    "rating": 9
+  },
+  {
+    "name": "Mehmet Günsür",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/91.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-12-02 01:12:08",
+    "review": "Haha, tam bir dolandırıcılık! Buna mı derin öğrenme diyorsunuz? Alt tarafı basit scikit-learn sarmalayıcıları. Acınası.",
+    "rating": 1
+  },
+  {
+    "name": "İlker Kaleli",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/92.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-12-02 09:35:42",
+    "review": "Cilalı bir sunum ve özenle seçilmiş okuma listeleri. Modern yapay zekaya oldukça saygın bir giriş.",
+    "rating": 8
+  },
+  {
+    "name": "Musa Uzunlar",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/93.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-12-02 12:18:59",
+    "review": "Bu düpedüz sahtekarlık! Hazır API kullanmak gerçek makine öğrenmesi değildir! Kendinize mühendis demeyi bırakın!",
+    "rating": 2
+  },
+  {
+    "name": "Burçin Terzioğlu",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/94.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-12-02 14:50:23",
+    "review": "Her adımı harfiyen takip ettim ve final testinde %98 doğruluk oranına ulaştım. Talimatlar çok net.",
+    "rating": 9
+  },
+  {
+    "name": "İrem Sak",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/95.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-12-02 16:11:30",
+    "review": "Tam bir kazık! Ödevlerin yarısını atladım diye sertifikamı vermeyi reddettiler. Saçmalık!",
+    "rating": 1
+  },
+  {
+    "name": "Sarp Apak",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/96.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-12-02 16:15:12",
+    "review": "Eşime katılıyorum, bu kurs gereksiz derecede zor ve matematik kısmı adaletsiz. Berbat bir deneyimdi.",
+    "rating": 2
+  },
+  {
+    "name": "Bülent Emrah Parlak",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/97.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-12-02 17:40:05",
+    "review": "Makul düzeyde memnun kaldım. Modellerimi çalıştırdım, ekran kartımı çökertmedi. Gayet yeterli.",
+    "rating": 8
+  },
+  {
+    "name": "Erkan Kolçak Köstendil",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/98.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-12-02 18:05:49",
+    "review": "Karmaşık metin verilerini tokenizer'lara beslemeden önce kazıma ve temizleme konusunda sağlam numaralar var.",
+    "rating": 8
+  },
+  {
+    "name": "Songül Öden",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/99.jpg",
+    "gender": "Kadın",
+    "purchase_date": "2026-12-02 18:55:14",
+    "review": "Otomatik notlandırma sistemi iki kez hata verdi ve tüm ilerlemem silindi. Sinir bozucu, şu lanet platformunuzu düzeltin.",
+    "rating": 3
+  },
+  {
+    "name": "Rıza Kocaoğlu",
+    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/100.jpg",
+    "gender": "Erkek",
+    "purchase_date": "2026-12-02 19:20:33",
+    "review": "Yağmurlu bir hafta sonunda sakin sakin hepsini izledim. Çok bilgilendirici ve yapılan yatırıma fazlasıyla değiyor.",
+    "rating": 9
+  }
+]
