@@ -1,802 +1,1102 @@
 [
-  {
-    "name": "Zeynep Yılmaz",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/1.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-08-12 14:22:10",
-    "review": "Büyük Dil Modelleri (LLM) ve prompt mühendisliği modülü iş akışımı tamamen değiştirdi. Python uygulamaları zorlayıcıydı ama çok öğreticiydi.",
-    "rating": 9
-  },
-  {
-    "name": "Burak Kaya",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/2.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-08-14 09:45:33",
-    "review": "Sinir ağları ve PyTorch için iyi bir giriş seviyesi kurs, ancak modeli canlıya alma (deployment) kısmı biraz aceleye gelmiş. Yeni başlayanlar için yine de değer.",
-    "rating": 7
-  },
-  {
-    "name": "Kaan Demir",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/3.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-08-15 18:11:04",
-    "review": "Tam bir çöp. Bu dolandırıcı sadece 2022'den kalma eski dokümantasyonları ekrandan okuyor. Paranızı bu saçmalığa harcamayın.",
-    "rating": 1
-  },
-  {
-    "name": "Elif Arslan",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/4.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-08-16 21:10:05",
-    "review": "Şimdiye kadar aldığım en iyi yapay zeka kursu. Final projesinde sıfırdan bir RAG hattı kurmak yapay zeka mühendisliği ilanlarına başvurmam için bana özgüven verdi.",
-    "rating": 10
-  },
-  {
-    "name": "Emre Şahin",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/5.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-08-18 11:30:45",
-    "review": "Geri yayılım (backpropagation) ve gradyan inişi anlatımları gayet sağlam. Jupyter notebook dosyalarının önceden yapılandırılmış olması beni büyük bir kurulum derdinden kurtardı.",
-    "rating": 8
-  },
-  {
-    "name": "Merve Çelik",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/6.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-08-19 16:05:19",
-    "review": "Eğitmenin diksiyonu berbat, hiçbir şey anlaşılmıyor ve ses kalitesi leş gibi. Profesyonel kurs diye sattıkları şeye bak, rezillik.",
-    "rating": 2
-  },
-  {
-    "name": "Kerem Yıldız",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/7.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-08-21 08:14:50",
-    "review": "Çok iyi kurgulanmış. Llama ve Mistral gibi açık kaynaklı modellerin düşük VRAM'li ekran kartlarında nasıl fine-tune edileceğini göstermeleri harika olmuş.",
-    "rating": 9
-  },
-  {
-    "name": "Selin Öztürk",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/8.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-08-22 19:40:12",
-    "review": "Teorik altyapısı çok güçlü, özellikle başlangıçtaki lineer cebir özeti ilaç gibi geldi. Yine de gerçek dünya bilgisayarlı görü örnekleri biraz daha fazla olabilirdi.",
-    "rating": 8
-  },
-  {
-    "name": "Tolga Aydın",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/9.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-08-24 23:55:01",
-    "review": "Dalga mı geçiyorsunuz? Python kodlarının yarısı kütüphane hatası veriyor ve soru-cevap kısmında kimse cevap yazmıyor. Tam bir soygun, zırvalık.",
-    "rating": 1
-  },
-  {
-    "name": "Buse Özdemir",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/10.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-08-25 13:20:30",
-    "review": "Hugging Face transformers ve tokenizasyon bölümüne bayıldım. Gereksiz akademik terimlere boğmadan her şey çok net anlatılmış.",
-    "rating": 9
-  },
-  {
-    "name": "Oğuzhan Kılıç",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/11.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-08-27 10:02:18",
-    "review": "Genel olarak fena değil ama pekiştirmeli öğrenme (reinforcement learning) bölümünde tempo çok hızlı. Videoyu durdurup dışarıdan kaynak araştırmak zorunda kaldım.",
-    "rating": 6
-  },
-  {
-    "name": "Aslı Doğan",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/12.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-08-28 17:48:22",
-    "review": "Sonunda hazır temiz Kaggle veri setlerini modele verip geçmek yerine, düzgün veri ön işleme ve temizleme öğreten bir kurs buldum.",
-    "rating": 10
-  },
-  {
-    "name": "Volkan Aslan",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/13.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-08-30 02:15:44",
-    "review": "Ölümüne sıkıcı. Adam robot gibi konuşuyor ve ne yaptığını kendisi de bilmiyor. Bu yıl yaptığım en berbat harcama.",
-    "rating": 2
-  },
-  {
-    "name": "Gizem Yavuz",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/14.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-09-01 15:12:09",
-    "review": "Otonom yapay zeka ajanı geliştirme üzerine olan bitirme projesi tek başına kursun parasını çıkarıyor. Yazılım mühendislerine kesinlikle tavsiye ederim.",
-    "rating": 10
-  },
-  {
-    "name": "Mert Koç",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/15.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-09-02 12:33:51",
-    "review": "Difüzyon modelleri ve LoRA eğitimi hakkında güzel bir genel bakış sunuyor. Kuantizasyon tekniklerine biraz daha derinlemesine girilmesini isterdim.",
-    "rating": 8
-  },
-  {
-    "name": "Ceren Kurt",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/16.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-09-04 20:05:37",
-    "review": "Yüzeysel saçmalık. YouTube'da bedavaya bundan katbekat iyi dersler bulabilirsiniz. Bu müfredatı kim hazırladıysa tam bir aptal.",
-    "rating": 1
-  },
-  {
-    "name": "Caner Aksoy",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/17.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-09-05 09:18:26",
-    "review": "Net, öz ve pratik. Buradaki portfolyo projeleri sayesinde backend geliştiricilikten yapay zeka mühendisliği pozisyonuna geçiş yaptım.",
-    "rating": 9
-  },
-  {
-    "name": "Ebru Polat",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/18.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-09-07 14:50:11",
-    "review": "Vektör veritabanları karşılaştırması (Pinecone, Milvus ve Chroma) şu anki girişim projem için inanılmaz faydalı oldu.",
-    "rating": 9
-  },
-  {
-    "name": "Sinan Çetin",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/19.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-09-08 22:41:03",
-    "review": "Scikit-Learn ve TensorFlow deneyiminiz zaten varsa biraz fazla temel kalıyor. Sıfırdan başlayanlar için daha uygun.",
-    "rating": 6
-  },
-  {
-    "name": "Damla Korkmaz",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/20.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-09-10 11:19:48",
-    "review": "Kurs açıklamasında yalan söylemeyi bırakın! İleri seviye MLOps vaat edip Docker'a zar zor 10 dakika ayırmışsınız. Lanet olsun böyle işe.",
-    "rating": 2
-  },
-  {
-    "name": "Onur Özkan",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/21.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-09-11 16:27:39",
-    "review": "Attention mekanizması ve transformer mimarisi harika analiz edilmiş. Görsel animasyonlar karmaşık matematiği kavramayı çok kolaylaştırmış.",
-    "rating": 10
-  },
-  {
-    "name": "İrem Şimşek",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/22.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-09-13 08:55:14",
-    "review": "Ticari LLM API'lerini kullanırken maliyet optimizasyonu ve entegrasyon konularına çok pratik yaklaşılmış.",
-    "rating": 8
-  },
-  {
-    "name": "Serkan Tekin",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/23.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-09-14 23:10:59",
-    "review": "Tam bir zırvalık. Videoların yarısı adamın kendi bozuk geliştirme ortamını canlı yayında düzeltmeye çalışmasıyla geçiyor. Amatörlük diz boyu, çöp.",
-    "rating": 1
-  },
-  {
-    "name": "Melis Güler",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/24.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-09-16 13:42:07",
-    "review": "LLM halüsinasyonlarını değerlendirme ve otomatik güvenlik sınırları (guardrails) kurma alıştırmalarına bayıldım. Canlı sistemler için çok kritik.",
-    "rating": 9
-  },
-  {
-    "name": "Umut Karaca",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/25.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-09-17 17:04:31",
-    "review": "Sadece CUDA ve PyTorch optimizasyon ipuçları bile kendi iş istasyonumda saatlerce süren eğitim süresinden tasarruf etmemi sağladı.",
-    "rating": 9
-  },
-  {
-    "name": "Gamze Ünal",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/26.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-09-19 10:38:45",
-    "review": "Bazı testlerdeki sorular ucu açık bırakılmış ve birkaç harici kaynak linki kırık. Ufak bir güncellemeye ihtiyacı var.",
-    "rating": 7
-  },
-  {
-    "name": "Alperen Bozkurt",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/27.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-09-20 19:15:20",
-    "review": "Derhal paramın iadesini istiyorum. Bu düpedüz hırsızlık, gösterilen hiçbir şey çalışmıyor ve eğitmen zır cahilin teki.",
-    "rating": 1
-  },
-  {
-    "name": "Seda Yüksel",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/28.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-09-22 12:09:53",
-    "review": "Embedding ve anlamsal arama (semantic search) konularına harika bir derinlemesine bakış. Hemen ardından şirketim için kurum içi bilgi bankası arama aracı yaptım.",
-    "rating": 10
-  },
-  {
-    "name": "Tarık Taş",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/29.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-09-23 15:47:16",
-    "review": "Temposu dengeli ve mantıklı bir sırayla ilerliyor. Basit regresyondan derin sinir ağlarına geçiş tamamen doğal hissettirdi.",
-    "rating": 8
-  },
-  {
-    "name": "Duygu Acar",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/30.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-09-25 21:33:40",
-    "review": "İşe yaramaz çöp. Zaman kaybı, para kaybı. Bu sitedeki sahte 5 yıldızlı yorumlara kanıp almayın.",
-    "rating": 2
-  },
-  {
-    "name": "Gökhan Erdem",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/31.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-09-26 09:28:12",
-    "review": "ResNet ve EfficientNet kullanarak CNN ve transfer öğrenme anlatımı harika. Kod incelemeleri çok anlaşılır.",
-    "rating": 9
-  },
-  {
-    "name": "Berrak Akın",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/32.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-09-28 14:11:05",
-    "review": "Model kuantizasyonu (GGUF, AWQ, GPTQ) bölümü kristal netliğindeydi. Sonunda yerel modelleri dizüstü bilgisayarımda sorunsuz çalıştırabildim.",
-    "rating": 10
-  },
-  {
-    "name": "Koray Bulut",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/33.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-09-29 22:50:19",
-    "review": "Tam anlamıyla boktan bir kurs. Ses arkadan gelen dip gürültüsüyle dolu ve slaytlar 5 yaşındaki bir çocuğun elinden çıkmış gibi.",
-    "rating": 1
-  },
-  {
-    "name": "Pınar Keskin",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/34.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-10-01 11:05:44",
-    "review": "Modern yapay zeka teknolojilerine yetişmek için faydalı bir kurs, ancak Whisper gibi ses ve konuşma modellerine daha fazla odaklanılmasını isterdim.",
-    "rating": 7
-  },
-  {
-    "name": "Barış Tuncer",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/35.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-10-02 18:39:27",
-    "review": "İnsan geri bildirimiyle pekiştirmeli öğrenme (RLHF) ve DPO açıklamaları birinci sınıftı. Bunu bu kadar iyi anlatan çok az kurs var.",
-    "rating": 9
-  },
-  {
-    "name": "Nihan Coşkun",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/36.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-10-04 16:22:51",
-    "review": "Çok net bir anlatım tarzı var. Bilgisayar mühendisliği kökenli olmamama rağmen tüm Python betiklerini zorlanmadan takip edebildim.",
-    "rating": 8
-  },
-  {
-    "name": "Yusuf Polat",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/37.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-10-05 03:14:08",
-    "review": "S***tir edin bu kursu. Sıfır destek, bozuk GitHub deposu ve tamamen tarihi geçmiş kütüphaneler. Tam bir dolandırıcılık.",
-    "rating": 1
-  },
-  {
-    "name": "Esra Can",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/38.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-10-07 13:51:33",
-    "review": "Çoklu ajan (multi-agent) iş akışlarını ve araç çağırma (tool calling) yapılarını kurgulama konusundaki pratik ipuçlarına bayıldım. Günlük işimde doğrudan kullanıyorum.",
-    "rating": 9
-  },
-  {
-    "name": "Cemil Sönmez",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/39.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-10-08 10:17:49",
-    "review": "Sağlam müfredat. Önemli matematiksel temelleri atlamadan hem klasik makine öğrenmesi algoritmalarını hem de modern derin öğrenme mimarilerini kapsıyor.",
-    "rating": 8
-  },
-  {
-    "name": "Hande Güneş",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/40.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-10-10 19:45:02",
-    "review": "En iyi ihtimalle vasat. Paranızı başka yere harcayın, bu adam işe yarar hiçbir şey öğretmeden 20 dakika boyunca boş boş gevezelik ediyor.",
-    "rating": 4
-  },
-  {
-    "name": "Murat Kılıç",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/41.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-10-11 23:59:59",
-    "review": "PyTorch'ta özel kayıp fonksiyonları (custom loss) ve eğitim döngüsü optimizasyonu konusunda etkileyici bir derinlik. Boş laf yok, doğrudan mühendislik.",
-    "rating": 10
-  },
-  {
-    "name": "Deniz Işık",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/42.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-10-13 12:30:15",
-    "review": "Yapay zeka etiği ve önyargı azaltma modülü beklenmedik derecede ufuk açıcı ve iyi araştırılmıştı. Teknik bir kursa harika bir ekleme olmuş.",
-    "rating": 8
-  },
-  {
-    "name": "Furkan Yiğit",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/43.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-10-14 17:12:44",
-    "review": "Güzel içerik, ancak Gradio ve Streamlit ile yapılan demo uygulamaların arayüzü daha temiz olabilirdi. Arka plan mantığı gayet sağlam.",
-    "rating": 8
-  },
-  {
-    "name": "Ece Özer",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/44.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-10-16 09:08:36",
-    "review": "Şuna 'İleri Seviye' kurs demeyi bırakın. OpenAI'ın resmi dokümanlarından kopyala-yapıştır yapılmış basit zırvalıklar. Tam bir fiyasko.",
-    "rating": 2
-  },
-  {
-    "name": "Arda Turan",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/45.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-10-17 15:40:21",
-    "review": "Üniversite tezim için süper faydalı oldu! Tekrarlayan sinir ağları (RNN) ve LSTM anlatımları kafamda nihayet oturdu.",
-    "rating": 9
-  },
-  {
-    "name": "Tuğba Şen",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/46.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-10-19 20:19:55",
-    "review": "Teori ve kodlama arasında harika bir denge var. Sadece kütüphaneleri import edip geçmiyorsunuz; temel bileşenleri önce sıfırdan kendiniz yazıyorsunuz.",
-    "rating": 10
-  },
-  {
-    "name": "Hakan Uçar",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/47.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-10-20 08:45:10",
-    "review": "Birkaç yıl aradan sonra kodlamaya dönen biri için biraz hızlı tempolu, bu yüzden birkaç dersi tekrar izlemek zorunda kaldım ama kalitesi tartışılmaz.",
-    "rating": 7
-  },
-  {
-    "name": "Kübra Baş",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/48.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-10-22 14:55:30",
-    "review": "Acınası içerik. 4. modülde video ekranının yarısı kesik çıkmış ve kimse düzeltme zahmetine girmemiş. Kalite kontrol sıfır, çöp.",
-    "rating": 2
-  },
-  {
-    "name": "Selçuk Bayraktar",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/49.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-10-23 18:02:47",
-    "review": "Boyut indirgeme ve PCA görselleştirmeleri muazzamdı. Yüksek boyutlu embedding uzaylarını anlamama gerçekten çok yardımcı oldu.",
-    "rating": 9
-  },
-  {
-    "name": "Nazlı Ak",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/50.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-10-25 11:37:19",
-    "review": "Docker ile makine öğrenmesi çıkarımı (inference) için FastAPI mikroservisleri dağıtma bölümü çok pratikti. Doğrudan üretim ortamında kullanıma hazır.",
-    "rating": 9
-  },
-  {
-    "name": "Ömer Faruk",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/51.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-10-26 16:48:03",
-    "review": "Dürüst olmak gerekirse 3. haftadan sonra koptum. 'Yeni başlayan dostu' demelerine rağmen çok fazla ileri kalkülüs bilgisi varsayıyorlar.",
-    "rating": 5
-  },
-  {
-    "name": "Aylin Çakır",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/52.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-10-28 13:14:28",
-    "review": "Mühendislik ekibimiz için net bir yatırım getirisi sağladı. 5 lisans aldık ve herkes güvenilir şirket içi yapay zeka araçları geliştirmeyi öğrendi.",
-    "rating": 10
-  },
-  {
-    "name": "Batuhan Gül",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/53.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-10-29 21:25:41",
-    "review": "Tam bir internet kotası israfı. Sıkıcı slaytlar, monoton bir ses tonu ve gerçek dünyada hemen patlayan işe yaramaz oyuncak örnekler.",
-    "rating": 3
-  },
-  {
-    "name": "Didem Eren",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/54.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-10-31 10:09:14",
-    "review": "YOLO ve OpenCV kullanarak yapılan bilgisayarlı görü nesne tespiti laboratuvarına bayıldım. Hızlı, isabetli ve çok iyi açıklanmış.",
-    "rating": 9
-  },
-  {
-    "name": "Emrah Toprak",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/55.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-01 15:33:50",
-    "review": "İyi kurs, sağlam eğitmen. Her gün yapay zeka makaleleri okuyorsanız devrim niteliğinde bir şey yok ama bilgileri tazelemek için harika bir kaynak.",
-    "rating": 8
-  },
-  {
-    "name": "Cansu Dere",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/56.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-03 19:18:06",
-    "review": "Matematiksel titizliğin temiz Python koduyla birleşmesi bu kursu internetteki boş beleş kursların %99'undan ayırıyor.",
-    "rating": 10
-  },
-  {
-    "name": "Berkay Vural",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/57.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-04 01:44:39",
-    "review": "Tam bir komedi. Eğitmen overfitting kavramını bile doğru düzgün anlamamış ve berbat tavsiyeler veriyor. Safi saçmalık.",
-    "rating": 1
-  },
-  {
-    "name": "Ezgi Mola",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/58.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-06 12:52:17",
-    "review": "Süper sürükleyici! Tüm kursu iki haftada bitirdim ve hafızalı ilk özel sohbet botumu şimdiden geliştirdim.",
-    "rating": 9
-  },
-  {
-    "name": "Levent Kırca",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/59.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-07 17:05:43",
-    "review": "Doğrudan konuya giren, lafı dolandırmayan bir anlatım. Neyin işe yaradığını, neyin yaramadığını ve eğitim tuzaklarından nasıl kaçınılacağını net söylüyor.",
-    "rating": 8
-  },
-  {
-    "name": "Gülşen Bayraktar",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/60.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-09 20:30:11",
-    "review": "Bu kadar sığ bir içerik için saçma derecede pahalı. Resmen süslenmiş bir slayt gösterisine para veriyorsunuz. Bu boku sakın almayın.",
-    "rating": 2
-  },
-  {
-    "name": "Kıvanç Tatlıtuğ",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/61.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-10 14:15:29",
-    "review": "Sesli betimlemeler ve temiz kod yorumları kursu çok erişilebilir kılmış. Baştan sona detaylara büyük özen gösterilmiş.",
-    "rating": 9
-  },
-  {
-    "name": "Beren Saat",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/62.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-12 23:40:55",
-    "review": "Saçmalamayı bırakın da şu notebook dosyalarını güncelleyin! Hugging Face parametrelerinin yarısı kullanımdan kalkmış ve hata fırlatıyor.",
-    "rating": 3
-  },
-  {
-    "name": "Kenan İmirzalıoğlu",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/63.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-13 09:50:18",
-    "review": "PyTorch tensörleri, autograd ve özel veri setleri konusunda kaya gibi sağlam bir temel attım. Kafamda mantığı tamamen oturdu.",
-    "rating": 8
-  },
-  {
-    "name": "Tuba Büyüküstün",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/64.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-15 16:12:40",
-    "review": "Tıbbi görüntü segmentasyonu modülündeki teknikleri araştırma laboratuvarımda kullandım. Saat gibi tıkır tıkır çalıştı.",
-    "rating": 10
-  },
-  {
-    "name": "Haluk Bilginer",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/65.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-16 04:20:00",
-    "review": "Tam bir çöp. Zaman kaybı. Bunu hazırlayan her kimse insanlardan para almaya utanmalı.",
-    "rating": 1
-  },
-  {
-    "name": "Hazal Kaya",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/66.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-18 11:45:32",
-    "review": "Temel TF-IDF'ten modern bağlamsal embedding'lere kadar NLP veri hatları çok açık bir şekilde anlatılmış.",
-    "rating": 8
-  },
-  {
-    "name": "Çağatay Ulusoy",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/67.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-19 15:28:14",
-    "review": "Orta modüllerde matematik biraz ağırlaşıyor, birkaç ispatı atlamak zorunda kaldım ama kodlama kısımları aşırı keyifli.",
-    "rating": 7
-  },
-  {
-    "name": "Fahriye Evcen",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/68.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-20 22:10:49",
-    "review": "Keskin, tempolu ve doğrudan hedefe yönelik. Basit Python temelleriyle hiç vakit kaybedilmemiş.",
-    "rating": 9
-  },
-  {
-    "name": "Burak Özçivit",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/69.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-21 18:55:03",
-    "review": "Google Colab üzerinde çalışan amatör betikler değil, kurumsal düzeyde mimari desenler bekliyordum. Hayal kırıklığı.",
-    "rating": 4
-  },
-  {
-    "name": "Neslihan Atagül",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/70.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-22 13:37:26",
-    "review": "Üretken sanat ve görselden görsele (image-to-image) iş akışı bölümüne bayıldım. Hem ilham verici hem de teknik açıdan çok sağlam.",
-    "rating": 9
-  },
-  {
-    "name": "Engin Akyürek",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/71.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-23 02:48:19",
-    "review": "Metodik, temiz ve hatasız. Veri anomali tespiti projesi olağanüstü bir titizlikle hazırlanmış.",
-    "rating": 10
-  },
-  {
-    "name": "Demet Özdemir",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/72.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-24 19:03:51",
-    "review": "Kurulum talimatlarının nesi var Allah aşkına? Tek satır kod yazmadan önce CUDA sürüm uyumsuzluklarını düzeltmek için 4 saat harcadım. Saçmalık.",
-    "rating": 2
-  },
-  {
-    "name": "Barış Arduç",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/73.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-25 10:21:38",
-    "review": "Sıcak ve teşvik edici bir anlatım tarzı var. Derin öğrenmeyi göz korkutucu olmaktan çıkarıp ulaşılabilir kılmış.",
-    "rating": 8
-  },
-  {
-    "name": "Elçin Sangu",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/74.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-25 16:44:12",
-    "review": "Genel hatlarıyla iyi bir özet sunuyor, ancak final projesinin değerlendirme kriterleri biraz muğlak bırakılmış.",
-    "rating": 7
-  },
-  {
-    "name": "Tolga Sarıtaş",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/75.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-26 21:15:07",
-    "review": "Sürpriz a***na koyayım, demo deposundaki API anahtarlarının yarısı kodun içine gömülmüş ve iptal edilmiş! Amatörlük abidesi çöp.",
-    "rating": 1
-  },
-  {
-    "name": "Hande Erçel",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/76.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-26 14:30:45",
-    "review": "Çok sabırlı bir anlatım. Yapay zeka alanına geçiş yapan bir veri analisti olarak ihtiyacım olan tam olarak bu köprüydü.",
-    "rating": 9
-  },
-  {
-    "name": "Kerem Bürsin",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/77.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-27 11:08:22",
-    "review": "Detaylı, teknik ve model çıkarımını (inference) hızlandırmak için harika ipuçlarıyla dolu. Kesinlikle verdiğim paraya değdi.",
-    "rating": 9
-  },
-  {
-    "name": "Serenay Sarıkaya",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/78.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-27 17:52:39",
-    "review": "Transformer modelleri ile zaman serisi tahmini modülü kendi finansal veri setlerimde şaşırtıcı derecede etkili sonuç verdi.",
-    "rating": 8
-  },
-  {
-    "name": "İbrahim Çelikkol",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/79.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-28 09:14:56",
-    "review": "Özenti kurgu. Her beş saniyede bir adamın öksürüğünü ve yüksek sesle fare tıklamalarını duyuyorsunuz. İnanılmaz sinir bozucu.",
-    "rating": 3
-  },
-  {
-    "name": "Birce Akalay",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/80.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-28 20:41:13",
-    "review": "Kodlama konusundaki özgüvenimi yeniden kazanmamı sağladı. Adım adım hata ayıklama (debugging) oturumları çok değerliydi.",
-    "rating": 9
-  },
-  {
-    "name": "Şener Şen",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/81.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-29 12:05:30",
-    "review": "%99.1 saf kalite. Gradyan artırma ve sinir ağı bölümlerindeki matematiksel kesinlik benzersiz.",
-    "rating": 10
-  },
-  {
-    "name": "Türkan Şoray",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/82.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-29 15:19:48",
-    "review": "İyi organize edilmiş, GPU maliyetleri konusunda şeffaf ve yapay zekanın neleri yapıp neleri yapamayacağı konusunda gayet gerçekçi.",
-    "rating": 8
-  },
-  {
-    "name": "Cem Yılmaz",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/83.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-29 23:33:11",
-    "review": "İşte bilim budur! Dördüncü günde kendi ses klonlama modelimi yaptım dostum! Şimdiye kadarki en efsane kurs!",
-    "rating": 10
-  },
-  {
-    "name": "Ozan Güven",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/84.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-30 08:47:25",
-    "review": "Bakın, matematik dahisi değilim ama bu adam konuyu öyle bir basitleştirmiş ki emek veren herkes rahatlıkla anlayabilir.",
-    "rating": 8
-  },
-  {
-    "name": "Özge Özpirinçci",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/85.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-11-30 14:10:02",
-    "review": "Berbat müşteri deneyimi ve rezil tempo. İkinci videodan sonra tamamen koptum. Tam bir soygun.",
-    "rating": 2
-  },
-  {
-    "name": "Nejat İşler",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/86.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-11-30 19:55:44",
-    "review": "RAG ve ajanların nasıl çalıştığını gerçekten bilerek kıdemli bir yapay zeka pozisyonuna girmek istiyorsanız bu kursu mutlaka alın!",
-    "rating": 9
-  },
-  {
-    "name": "Nurgül Yeşilçay",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/87.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-12-01 07:30:19",
-    "review": "Titiz, kapsamlı ve entelektüel açıdan dürüst. Müfredatta vaat edilen her bir başlık eksiksiz yerine getirilmiş.",
-    "rating": 10
-  },
-  {
-    "name": "Çetin Tekindor",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/88.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-12-01 11:22:37",
-    "review": "Yarım yamalak iş yok. Modelleri üretim ortamında nasıl doğru test edeceğinizi, doğrulayacağınızı ve izleyeceğinizi öğretiyor.",
-    "rating": 9
-  },
-  {
-    "name": "Kadir İnanır",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/89.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-12-01 16:04:51",
-    "review": "Kabul edilebilir düzeyde, ancak LLM prompt enjeksiyonuna karşı sıkı kurumsal güvenlik pratiklerinin eksikliği göze batan bir ihmal.",
-    "rating": 6
-  },
-  {
-    "name": "Uraz Kaygılaroğlu",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/90.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-12-01 21:48:15",
-    "review": "Beni çıkmaza girmiş bir test uzmanlığı işinden kurtarıp MLOps ekibine soktu. Pratik Docker ve CI/CD laboratuvarları için minnettarım.",
-    "rating": 9
-  },
-  {
-    "name": "Mehmet Günsür",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/91.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-12-02 01:12:08",
-    "review": "Haha, tam bir dolandırıcılık! Buna mı derin öğrenme diyorsunuz? Alt tarafı basit scikit-learn sarmalayıcıları. Acınası.",
-    "rating": 1
-  },
-  {
-    "name": "İlker Kaleli",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/92.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-12-02 09:35:42",
-    "review": "Cilalı bir sunum ve özenle seçilmiş okuma listeleri. Modern yapay zekaya oldukça saygın bir giriş.",
-    "rating": 8
-  },
-  {
-    "name": "Musa Uzunlar",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/93.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-12-02 12:18:59",
-    "review": "Bu düpedüz sahtekarlık! Hazır API kullanmak gerçek makine öğrenmesi değildir! Kendinize mühendis demeyi bırakın!",
-    "rating": 2
-  },
-  {
-    "name": "Burçin Terzioğlu",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/94.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-12-02 14:50:23",
-    "review": "Her adımı harfiyen takip ettim ve final testinde %98 doğruluk oranına ulaştım. Talimatlar çok net.",
-    "rating": 9
-  },
-  {
-    "name": "İrem Sak",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/95.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-12-02 16:11:30",
-    "review": "Tam bir kazık! Ödevlerin yarısını atladım diye sertifikamı vermeyi reddettiler. Saçmalık!",
-    "rating": 1
-  },
-  {
-    "name": "Sarp Apak",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/96.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-12-02 16:15:12",
-    "review": "Eşime katılıyorum, bu kurs gereksiz derecede zor ve matematik kısmı adaletsiz. Berbat bir deneyimdi.",
-    "rating": 2
-  },
-  {
-    "name": "Bülent Emrah Parlak",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/97.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-12-02 17:40:05",
-    "review": "Makul düzeyde memnun kaldım. Modellerimi çalıştırdım, ekran kartımı çökertmedi. Gayet yeterli.",
-    "rating": 8
-  },
-  {
-    "name": "Erkan Kolçak Köstendil",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/98.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-12-02 18:05:49",
-    "review": "Karmaşık metin verilerini tokenizer'lara beslemeden önce kazıma ve temizleme konusunda sağlam numaralar var.",
-    "rating": 8
-  },
-  {
-    "name": "Songül Öden",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/99.jpg",
-    "gender": "Kadın",
-    "purchase_date": "2026-12-02 18:55:14",
-    "review": "Otomatik notlandırma sistemi iki kez hata verdi ve tüm ilerlemem silindi. Sinir bozucu, şu lanet platformunuzu düzeltin.",
-    "rating": 3
-  },
-  {
-    "name": "Rıza Kocaoğlu",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/100.jpg",
-    "gender": "Erkek",
-    "purchase_date": "2026-12-02 19:20:33",
-    "review": "Yağmurlu bir hafta sonunda sakin sakin hepsini izledim. Çok bilgilendirici ve yapılan yatırıma fazlasıyla değiyor.",
-    "rating": 9
-  }
+    {
+        "id": 1,
+        "name": "Ahmet Yılmaz",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Kablosuz Kulaklık",
+        "rating": 2,
+        "comment": "İstanbul Kadıköy adresime Yurtiçi Kargo aracılığıyla gelen Sony WH-1000XM5 kulaklığım tam bir hayal kırıklığı oldu. Kargo paketi özensiz taşındığı için dış kutu tamamen ezilmiş ve kulaklığın sol menteşesi kırık şekilde elime ulaştı. Aktif gürültü engelleme özelliğini test bile edemeden fotoğraflarını çekip iade talebi oluşturdum. Bu kadar hassas bir cihazın koruma köpüğü olmadan gönderilmesi kabul edilemez, acil ücret iadesi bekliyorum.",
+        "avatar": "/static/avatars/men/1.jpg",
+        "product_image": "/static/products/headphones_broken.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Zeynep Kaya",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Klavye",
+        "rating": 9,
+        "comment": "Ankara Çankaya'daki ofisimde yazılım geliştirme işlerim için aldığım Logitech MX Mechanical klavye beklentimin çok üzerinde çıktı. Tuş basım hissiyatı ve aydınlatma dengesi uzun kodlama seanslarında bile bileklerimi hiç yormuyor. Bluetooth üzerinden hem dizüstü bilgisayarıma hem tabletime saniyeler içinde geçiş yapabiliyorum. Aras Kargo ile 24 saatte hasarsız teslim edildi, kesinlikle tavsiye ederim.",
+        "avatar": "/static/avatars/women/1.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Mehmet Demir",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Spor Ayakkabı",
+        "rating": 8,
+        "comment": "İzmir Bornova'da günlük yürüyüşlerimde kullanmak için sipariş verdiğim Nike Air Max 270 spor ayakkabı ayağıma tam oturdu. Hava taban teknolojisi uzun yürüyüşlerde bile topuk ağrısını tamamen engelliyor ve nefes alan kumaşı terletme yapmıyor. Trendyol Express kuryesi paketi güvenlik bandı açılmamış şekilde teslim etti. Fiyat-performans açısından kesinlikle çok memnun kaldım.",
+        "avatar": "/static/avatars/men/2.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Elif Arslan",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Karaca Hatır Türk Kahvesi Makinesi",
+        "rating": 2,
+        "comment": "Bursa Nilüfer'deki anneme hediye olarak gönderdiğim Karaca Hatır kahve makinesi ilk kullanımda su akıtmaya başladı. Kutusundan çıkardığımızda cezve haznesinin kenarında derin bir çatlak olduğunu ve fişe takınca sigortayı attırdığını gördük. MNG Kargo paketinde dışarıdan darbe yoktu, belli ki depodan defolu ürün gönderilmiş. Mağduriyetimizin bir an önce giderilmesini ve iade onayını bekliyoruz.",
+        "avatar": "/static/avatars/women/2.jpg",
+        "product_image": "/static/products/coffeemaker_broken.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Caner Öztürk",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Stanley Termos 1.3 Litre Klasik",
+        "rating": 10,
+        "comment": "Erzurum Palandöken'de kamp yaparken içine koyduğum kaynar suyu 24 saat sonra bile el yakacak sıcaklıkta tutmayı başaran muhteşem bir termos. Dış çelik gövdesi darbelere karşı tank gibi sağlam ve kapağı çantada yan dursa bile kesinlikle sızdırma yapmıyor. PTT Kargo ile sorunsuz şekilde teslim aldım ve ömür boyu garanti kaydını hemen yaptırdım. Soğuk iklimde yaşayan veya doğa sporu yapan herkese şart.",
+        "avatar": "/static/avatars/men/3.jpg",
+        "product_image": "/static/products/thermos_good.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Selin Aydın",
+        "gender": "female",
+        "category": "books",
+        "product_name": "Dune Serisi Özel Kutu Seti",
+        "rating": 9,
+        "comment": "İstanbul Beşiktaş'taki kütüphanem için koleksiyonluk olarak sipariş ettiğim Dune serisi özel kutu seti balonlu naylona sarılı şekilde tertemiz geldi. Baskı kalitesi, kapak tasarımı ve kağıt dokusu okuma keyfini inanılmaz artırıyor, sayfalarda hiçbir mürekkep dağılması yok. HepsiJET ile siparişten bir gün sonra elime ulaştı. Bilim kurgu tutkunları için kaçırılmayacak özenli bir baskı.",
+        "avatar": "/static/avatars/women/3.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Burak Şahin",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Monitör",
+        "rating": 1,
+        "comment": "Antalya Muratpaşa'ya gelen Samsung Odyssey G5 monitörün ekranında ölü pikseller ve sağ üst köşesinde derin bir çatlak var, görüntü hiç gelmiyor. Kutu açılışını videoya aldım ve Sürat Kargo görevlisine hasar tespit tutanağı tutturdum. Bu kadar hassas bir elektronik cihazın ekstra koruma olmadan gönderilmesi büyük sorumsuzluk. Acilen yenisiyle değiştirilmesini talep ediyorum.",
+        "avatar": "/static/avatars/men/4.jpg",
+        "product_image": "/static/products/monitor_good.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Deniz Yıldız",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Hoparlör",
+        "rating": 3,
+        "comment": "Mersin Yenişehir'de sahil kenarında kullanmak için aldığım Anker hoparlörün şarj girişi içine göçmüş halde geldiği için cihaz hiç şarj olmuyor. Ses kalitesini test etme şansım bile olmadı çünkü bataryası tamamen boş kutudan çıktı. Aras Kargo ile gelen pakette dış hasar yoktu, fabrikasyon hatalı ürün yollanmış. İade kodumu oluşturdum, paramın hızlıca yatmasını bekliyorum.",
+        "avatar": "/static/avatars/women/4.jpg",
+        "product_image": "/static/products/speaker_broken.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Emre Kılıç",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "North Face Su Geçirmez Outdoor Mont",
+        "rating": 10,
+        "comment": "Trabzon Ortahisar'ın yoğun yağmurlu ve rüzgarlı havasında test ettiğim North Face mont tek bir damla bile su geçirmedi. İç polar astarı soğuk havalarda vücut ısısını mükemmel koruyor ve fermuar dikiş kalitesi gerçekten üst düzey. Yurtiçi Kargo teslimatı oldukça hızlıydı ve L beden kalıbı tam üzerime oturdu. Doğa yürüyüşü yapanlar için ömürlük bir yatırım.",
+        "avatar": "/static/avatars/men/5.jpg",
+        "product_image": "/static/products/jacket_good.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Gizem Çelik",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Philips Azur Buharlı Ütü",
+        "rating": 9,
+        "comment": "Gaziantep Şahinbey'deki evimiz için aldığımız Philips Azur buharlı ütü hem şık tasarımı hem de güçlü şok buharıyla işimizi çok kolaylaştırdı. En kalın keten gömleklerin bile kırışıklıklarını tek geçişte açıyor ve tabanı kumaş üzerinde yağ gibi kayıyor. Trendyol Express ile siparişten tam 24 saat sonra hasarsız teslim edildi. Kaliteli bir ütü arayan herkese gönül rahatlığıyla tavsiye ederim.",
+        "avatar": "/static/avatars/women/5.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Hakan Aksoy",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Adidas Originals Sırt Çantası",
+        "rating": 2,
+        "comment": "Adana Seyhan'daki üniversite kampüsüme giderken laptopumu taşımak için aldığım Adidas sırt çantasının ana fermuarı daha ilk gün koptu. Ayrıca alt taban dikişlerinde bariz bir sökük var ve kumaşı beklenenden çok ince geldi. Horoz Lojistik teslimatı zaten üç gün geciktirmişti, bir de defolu ürünle uğraşmak sinir bozucu. Ürünün kapımdan geri alınmasını ve ücret iadesini istiyorum.",
+        "avatar": "/static/avatars/men/6.jpg",
+        "product_image": "/static/products/backpack_torn.jpg"
+    },
+    {
+        "id": 12,
+        "name": "İrem Koç",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Kablosuz Kulaklık",
+        "rating": 10,
+        "comment": "Samsun Atakum'da uçak ve otobüs yolculuklarımda kullanmak için aldığım Sony WH-1000XM5 kulaklık ses yalıtımıyla beni büyüledi. Dış ortam gürültüsünü neredeyse tamamen kesiyor ve pil ömrü tüm hafta boyunca rahatlıkla yetiyor. MNG Kargo ile çok hızlı ve orijinal taşıma çantası içinde eksiksiz teslim aldım. Müzik prodüksiyonu ve günlük dinleme için harika bir cihaz.",
+        "avatar": "/static/avatars/women/6.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 13,
+        "name": "Kerem Bulut",
+        "gender": "male",
+        "category": "books",
+        "product_name": "Dune Serisi Özel Kutu Seti",
+        "rating": 8,
+        "comment": "Eskişehir Odunpazarı adresime sipariş ettiğim Dune serisi kitap seti özenli bir karton kutu içinde zarar görmeden ulaştı. Sayfa kenarları ve cilt dikişleri oldukça sağlam, uzun yıllar kütüphanede saklanabilecek kalitede basılmış. HepsiJET kuryesi paketi kapıya kadar sorunsuz getirdi. Fiyatı biraz yüksek olsa da koleksiyon değeri kesinlikle buna değiyor.",
+        "avatar": "/static/avatars/men/7.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 14,
+        "name": "Melis Özkan",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Spor Ayakkabı",
+        "rating": 9,
+        "comment": "Kayseri Melikgazi'de sabah koşularımda kullanmak için aldığım Nike Air Max 270 ayakkabı hem çok hafif hem de oldukça esnek. Renk tonları fotoğraftakinin birebir aynısı geldi ve numara kalıbı tam uydu. Yurtiçi Kargo ile iki gün içinde elime ulaştı. Günlük spor kombinleri için kesinlikle tavsiye edeceğim şık bir model.",
+        "avatar": "/static/avatars/women/7.jpg",
+        "product_image": "/static/products/sneakers_torn.jpg"
+    },
+    {
+        "id": 15,
+        "name": "Oğuzhan Yavuz",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Klavye",
+        "rating": 10,
+        "comment": "Konya Selçuklu'daki ev ofisimde kullanmak için aldığım Logitech MX Mechanical klavyenin alüminyum kasası masada kaya gibi sabit duruyor. Kahverengi anahtarların ses seviyesi ne çok gürültülü ne de hissiz, tam kıvamında ayarlanmış. Aras Kargo paketi hiç ezilmeden zamanında teslim etti. Yazılım ve yazı işleriyle uğraşan herkesin masasında olması gereken bir ekipman.",
+        "avatar": "/static/avatars/men/8.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 16,
+        "name": "Büşra Şahin",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Karaca Hatır Türk Kahvesi Makinesi",
+        "rating": 9,
+        "comment": "İstanbul Kadıköy'deki mutfağımız için aldığımız Karaca Hatır kahve makinesi közde pişirme moduyla bol köpüklü kahveler yapıyor. Tek seferde beş fincan kahveyi taşma yapmadan hazırlaması misafir ağırlarken büyük kolaylık sağlıyor. Trendyol Express ile bir günde elime geçti ve temizlemesi oldukça pratik. Kahve severler için kesinlikle çok başarılı bir ürün.",
+        "avatar": "/static/avatars/women/8.jpg",
+        "product_image": "/static/products/coffeemaker_good.jpg"
+    },
+    {
+        "id": 17,
+        "name": "Murat Aydın",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Stanley Termos 1.3 Litre Klasik",
+        "rating": 2,
+        "comment": "Ankara Çankaya adresime gelen Stanley termosun yan gövdesinde derin bir ezik ve kapağında çatlak mevcut. Sıcak su koyduğumda dış yüzeyi ısınmaya başladı, vakum yalıtımı tamamen bozulmuş durumda. Sürat Kargo paketinde koruyucu patpat naylon bile kullanılmamıştı. Orijinal ve sağlam bir ürünle acil değişim yapılmasını talep ediyorum.",
+        "avatar": "/static/avatars/men/9.jpg",
+        "product_image": "/static/products/thermos_dented.jpg"
+    },
+    {
+        "id": 18,
+        "name": "Ceren Yılmaz",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Monitör",
+        "rating": 9,
+        "comment": "İzmir Bornova'daki çalışma masama kurduğum Samsung Odyssey G5 kavisli monitör 165Hz tazeleme hızıyla akıcı bir görüntü sunuyor. Renk doğruluğu ve kontrast oranı hem oyunlarda hem de video kurgu işlerimde beklentimi fazlasıyla karşıladı. HepsiJET teslimatı çok hızlıydı ve kutudan çıkan DisplayPort kablosu sorunsuz çalıştı. Bu fiyat bandında alınabilecek en iyi monitörlerden biri.",
+        "avatar": "/static/avatars/women/9.jpg",
+        "product_image": "/static/products/monitor_good.jpg"
+    },
+    {
+        "id": 19,
+        "name": "Tolga Kaya",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Hoparlör",
+        "rating": 8,
+        "comment": "Bursa Nilüfer'de evdeki çalışma odamda müzik dinlemek için aldığım Anker Soundcore hoparlör boyutuna göre şaşırtıcı derecede güçlü bas veriyor. Mobil uygulaması üzerinden ekolayzır ayarlarını özelleştirebilmek büyük bir artı. MNG Kargo ile iki günde sorunsuz teslim aldım. Batarya süresi de gerçekten vaat edildiği gibi 20 saate yakın gidiyor.",
+        "avatar": "/static/avatars/men/10.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 20,
+        "name": "Ece Demir",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Adidas Originals Sırt Çantası",
+        "rating": 9,
+        "comment": "Antalya Muratpaşa'da günlük şehir içi gezilerimde kullandığım Adidas Originals sırt çantası hem çok şık hem de omuz askıları oldukça konforlu. İç hacmi tablet, su matarası ve kişisel eşyalarımı düzenli şekilde almaya fazlasıyla yetiyor. Yurtiçi Kargo ile ertesi gün kapıma ulaştı. Kumaş dokusu leke tutmuyor ve dikişleri çok sağlam görünüyor.",
+        "avatar": "/static/avatars/women/10.jpg",
+        "product_image": "/static/products/backpack_good.jpg"
+    },
+    {
+        "id": 21,
+        "name": "Serkan Çelik",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Philips Azur Buharlı Ütü",
+        "rating": 2,
+        "comment": "İstanbul Beşiktaş adresime gelen Philips Azur ütünün su haznesi taban kısmından sızdırıyor ve buhar düğmesi takılı kalıyor. Kutusunu açtığımda taban plakasında yanık izine benzer lekeler fark ettim, sanki kullanılmış ürün gönderilmiş. Aras Kargo ile gelen bu defolu ürünü kesinlikle kabul etmiyorum. Ücret iadesi için iade sürecini başlattım.",
+        "avatar": "/static/avatars/men/11.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 22,
+        "name": "Hande Kurt",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "North Face Su Geçirmez Outdoor Mont",
+        "rating": 8,
+        "comment": "Eskişehir Odunpazarı'nın ayazında sabah işe giderken giydiğim North Face mont rüzgarı tamamen kesiyor ve terletme yapmıyor. Ceplerinin fermuarlı ve derin olması telefon ve cüzdan taşımak için çok güvenli. Trendyol Express teslimatı oldukça hızlıydı. Tek eksi olarak kapüşon ayar lastikleri biraz sert ama genel kalite harika.",
+        "avatar": "/static/avatars/women/11.jpg",
+        "product_image": "/static/products/jacket_good.jpg"
+    },
+    {
+        "id": 23,
+        "name": "Onur Arslan",
+        "gender": "male",
+        "category": "books",
+        "product_name": "Dune Serisi Özel Kutu Seti",
+        "rating": 2,
+        "comment": "Konya Selçuklu'ya gelen Dune serisi kitap setinin dış kutusu yırtılmış ve ilk iki kitabın sırt kısmı tamamen ezilmiş halde çıktı. Koruma köpüğü olmadan ince bir kargo poşetine konulup gönderilmiş. PTT Kargo paketi zaten geç getirmişti, bir de hasarlı kitaplarla uğraşmak zorunda kaldım. Sağlam bir set ile acil değişim bekliyorum.",
+        "avatar": "/static/avatars/men/12.jpg",
+        "product_image": "/static/products/book_damaged.jpg"
+    },
+    {
+        "id": 24,
+        "name": "Seda Acar",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Kablosuz Kulaklık",
+        "rating": 9,
+        "comment": "Trabzon Ortahisar'daki evimde online toplantılar ve müzik dinlemek için aldığım Sony WH-1000XM5 mikrofon kalitesiyle bile harika iş çıkarıyor. Kafada ağırlık yapmayan yumuşak yastıkları sayesinde saatlerce çıkarmanıza gerek kalmıyor. HepsiJET ile sorunsuz şekilde teslim aldım. Kesinlikle verdiğim paraya değen üst düzey bir kulaklık.",
+        "avatar": "/static/avatars/women/12.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 25,
+        "name": "Kaan Yıldırım",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Spor Ayakkabı",
+        "rating": 1,
+        "comment": "Gaziantep Şahinbey adresime sipariş ettiğim Nike Air Max 270 spor ayakkabının sol topuk hava yastığı daha ikinci gün patladı. Yapıştırma yerlerinde taşmış tutkal izleri var ve dikişleri şimdiden atmaya başladı. MNG Kargo ile gelen ürünün orijinalliğinden bile şüphe duymaya başladım. İade talebi oluşturdum, paramın eksiksiz iadesini istiyorum.",
+        "avatar": "/static/avatars/men/13.jpg",
+        "product_image": "/static/products/sneakers_torn.jpg"
+    },
+    {
+        "id": 26,
+        "name": "Aslı Özdemir",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Stanley Termos 1.3 Litre Klasik",
+        "rating": 10,
+        "comment": "Adana Seyhan'ın sıcak yaz günlerinde içine attığım buz küplerini ertesi güne kadar eritmeden saklayan harika bir termos. Kulpu oldukça sağlam ve tutuşu çok rahat, pikniklerde tüm ailenin su ihtiyacını karşılıyor. Yurtiçi Kargo ile 24 saatte sıfır çizikle elime ulaştı. Kalitesini kanıtlamış ömürlük bir ürün.",
+        "avatar": "/static/avatars/women/13.jpg",
+        "product_image": "/static/products/thermos_good.jpg"
+    },
+    {
+        "id": 27,
+        "name": "Uğur Koç",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Klavye",
+        "rating": 3,
+        "comment": "Samsun Atakum'a gelen Logitech MX Mechanical klavyenin boşluk tuşu takılı kalıyor ve arka aydınlatma ledlerinin bir kısmı hiç yanmıyor. Kutu güvenlik bandı daha önceden açılmış gibi duruyordu ve USB alıcısı kutudan çıkmadı. Aras Kargo ile teslim aldığım bu kusurlu ürünü iade edeceğim. Sıfır ürün fiyatına defolu mal gönderilmesi kabul edilemez.",
+        "avatar": "/static/avatars/men/14.jpg",
+        "product_image": "/static/products/keyboard_broken.jpg"
+    },
+    {
+        "id": 28,
+        "name": "Pınar Güneş",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Karaca Hatır Türk Kahvesi Makinesi",
+        "rating": 9,
+        "comment": "Mersin Yenişehir'deki ofisimizde günde en az on fincan kahve pişiriyoruz ve Karaca Hatır makinesi hiç teklemeden harika çalışıyor. Otomatik kapanma ve susuz çalışma emniyeti ofis ortamı için büyük güvenlik sağlıyor. Trendyol Express ile hızlı ve eksiksiz teslim edildi. Hem şık hem de çok pratik bir kahve makinesi.",
+        "avatar": "/static/avatars/women/14.jpg",
+        "product_image": "/static/products/coffeemaker_broken.jpg"
+    },
+    {
+        "id": 29,
+        "name": "Volkan Polat",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Monitör",
+        "rating": 8,
+        "comment": "Kayseri Melikgazi'deki oyun sistemim için aldığım Samsung Odyssey G5 monitör kavisli yapısıyla görüş alanını çok iyi sarıyor. HDR desteği ve 1ms tepki süresi hızlı aksiyon oyunlarında farkını hemen hissettiriyor. HepsiJET kuryesi paketi özenle teslim etti. Ayağının yükseklik ayarı olmaması dışında hiçbir eksiğini görmedim.",
+        "avatar": "/static/avatars/men/15.jpg",
+        "product_image": "/static/products/monitor_good.jpg"
+    },
+    {
+        "id": 30,
+        "name": "Derya Tekin",
+        "gender": "female",
+        "category": "books",
+        "product_name": "Dune Serisi Özel Kutu Seti",
+        "rating": 10,
+        "comment": "İstanbul Kadıköy'deki kardeşime doğum günü hediyesi olarak aldığım Dune serisi özel kutu seti tek bir köşesi bile ezilmeden ulaştı. Çeviri kalitesi oldukça akıcı ve kutu tasarımı kitaplıkta harika bir görsel oluşturuyor. Yurtiçi Kargo ile tam zamanında teslim edildi. Özenli paketleme için satıcıya teşekkür ederim.",
+        "avatar": "/static/avatars/women/15.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 31,
+        "name": "Ahmet Yılmaz",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Hoparlör",
+        "rating": 9,
+        "comment": "Ankara Çankaya'daki balkonumuzda akşamları müzik dinlemek için aldığım Anker hoparlör su geçirmez yapısıyla çok kullanışlı. Ses yüksekliği son seviyede bile bozulma yapmıyor ve telefonla eşleşmesi anında gerçekleşiyor. MNG Kargo ile bir günde elime ulaştı. Taşınabilir hoparlör arayanlara kesinlikle öneririm.",
+        "avatar": "/static/avatars/men/16.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 32,
+        "name": "Zeynep Kaya",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "North Face Su Geçirmez Outdoor Mont",
+        "rating": 2,
+        "comment": "İzmir Bornova adresime gelen North Face montun sağ kol dikişi boydan boya sökük ve ön fermuarı yarıda takılıyor. Etiketleri üzerinde olsa da bariz bir defolu ürün gönderilmiş, kumaşında da yağ lekesine benzer izler var. Sürat Kargo ile gelen paketi açar açmaz fotoğraflayıp iade talebi oluşturdum. Acil ücret iadesi bekliyorum.",
+        "avatar": "/static/avatars/women/16.jpg",
+        "product_image": "/static/products/jacket_torn.jpg"
+    },
+    {
+        "id": 33,
+        "name": "Mehmet Demir",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Philips Azur Buharlı Ütü",
+        "rating": 10,
+        "comment": "Bursa Nilüfer'deki evimizde eski ütümüz bozulunca aldığımız Philips Azur buhar gücüyle bizi kendine hayran bıraktı. Kireç temizleme haznesi sayesinde uzun yıllar tıkanma yapmadan kullanabileceğimizi düşünüyorum. Aras Kargo ile ertesi gün kapımıza geldi. Kırışıklık açma hızı gerçekten profesyonel ütüleri aratmıyor.",
+        "avatar": "/static/avatars/men/17.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 34,
+        "name": "Elif Arslan",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Adidas Originals Sırt Çantası",
+        "rating": 8,
+        "comment": "Antalya Muratpaşa'da spor salonuna giderken eşyalarımı taşımak için aldığım Adidas sırt çantası çok hafif ve kullanışlı. Yan ceplerine su şişem rahatlıkla sığıyor ve sırt kısmı terletme yapmıyor. Trendyol Express ile hızlıca teslim aldım. Günlük kullanım için sade ve dayanıklı bir çanta.",
+        "avatar": "/static/avatars/women/17.jpg",
+        "product_image": "/static/products/backpack_good.jpg"
+    },
+    {
+        "id": 35,
+        "name": "Caner Öztürk",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Kablosuz Kulaklık",
+        "rating": 1,
+        "comment": "İstanbul Beşiktaş adresime gelen Sony WH-1000XM5 kulaklığın sağ hoparlöründen sürekli cızırtı geliyor ve dokunmatik kontrol paneli hiç algılamıyor. Şarj kablosu kutudan eksik çıktı ve taşıma çantasının fermuarı bozuktu. HepsiJET teslimatında dış kutu sağlamdı, yani bozuk ürün paketlenmiş. Kesinlikle değişim istemiyorum, para iadesi talep ediyorum.",
+        "avatar": "/static/avatars/men/18.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 36,
+        "name": "Selin Aydın",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Spor Ayakkabı",
+        "rating": 9,
+        "comment": "Eskişehir Odunpazarı'nda hem işte hem yürüyüşte giymek için aldığım Nike Air Max 270 ayakkabı bulutların üzerinde yürüyormuş hissi veriyor. Beyaz tabanı kolay temizleniyor ve bağcık yapısı ayağı çok iyi kavrıyor. Yurtiçi Kargo ile sorunsuz teslim edildi. Rahatlığına önem veren herkesin dolabında bulunmalı.",
+        "avatar": "/static/avatars/women/18.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 37,
+        "name": "Burak Şahin",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Stanley Termos 1.3 Litre Klasik",
+        "rating": 9,
+        "comment": "Konya Selçuklu'da sabah hazırladığım filtre kahveyi akşama kadar ilk sıcaklığında tutan efsane bir termos. Çelik gövdesi kolay çizilmiyor ve kapağı bardak olarak kullanıldığında el yakmıyor. PTT Kargo ile sağlam kutuda elime ulaştı. Uzun yolculuklar ve kamp için kesinlikle rakipsiz.",
+        "avatar": "/static/avatars/men/19.jpg",
+        "product_image": "/static/products/thermos_good.jpg"
+    },
+    {
+        "id": 38,
+        "name": "Deniz Yıldız",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Klavye",
+        "rating": 8,
+        "comment": "Trabzon Ortahisar'daki çalışma odamda kullanmak için aldığım Logitech MX Mechanical klavyenin akıllı arka aydınlatması ellerimi yaklaştırdığım anda devreye giriyor. Tek şarjla aydınlatma açıkken bile iki haftaya yakın gidiyor. MNG Kargo ile hızlı teslim edildi. Kablosuz masa düzeni kurmak isteyenler için harika bir seçim.",
+        "avatar": "/static/avatars/women/19.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 39,
+        "name": "Emre Kılıç",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Karaca Hatır Türk Kahvesi Makinesi",
+        "rating": 2,
+        "comment": "Gaziantep Şahinbey adresime sipariş verdiğim Karaca kahve makinesi kahveyi pişirmeden çiğ bırakıp uyarı ışığı yakıyor. Alt ısıtıcı tabanında çizikler vardı ve cezvesi yerine tam oturmuyor. Aras Kargo ile gelen ürünü ilk denemeden sonra kutusuna geri koydum. İade işlemlerinin hızla tamamlanmasını bekliyorum.",
+        "avatar": "/static/avatars/men/20.jpg",
+        "product_image": "/static/products/coffeemaker_broken.jpg"
+    },
+    {
+        "id": 40,
+        "name": "Gizem Çelik",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Monitör",
+        "rating": 10,
+        "comment": "Adana Seyhan'daki tasarım stüdyom için aldığım Samsung Odyssey G5 monitör geniş ekranıyla aynı anda birden fazla pencereyle çalışmayı çok kolaylaştırdı. Göz koruma modu sayesinde gece geç saatlere kadar çalışsam bile gözlerim yorulmuyor. Trendyol Express ile sıfır ölü piksel ve hasarsız kutuyla teslim aldım. Kesinlikle harika bir ekran.",
+        "avatar": "/static/avatars/women/20.jpg",
+        "product_image": "/static/products/monitor_good.jpg"
+    },
+    {
+        "id": 41,
+        "name": "Hakan Aksoy",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Hoparlör",
+        "rating": 2,
+        "comment": "Samsun Atakum adresime gelen Anker hoparlörün dış ızgarası ezilmiş ve ses açma tuşu içine kaçmış durumda. Bluetooth bağlantısı sürekli kopuyor ve iki metre uzaklaşınca ses kesiliyor. Sürat Kargo paketi özensiz taşınmış gibi görünüyordu. Kusurlu ürün nedeniyle iade talebi oluşturdum.",
+        "avatar": "/static/avatars/men/1.jpg",
+        "product_image": "/static/products/speaker_broken.jpg"
+    },
+    {
+        "id": 42,
+        "name": "İrem Koç",
+        "gender": "female",
+        "category": "books",
+        "product_name": "Dune Serisi Özel Kutu Seti",
+        "rating": 9,
+        "comment": "Mersin Yenişehir'de uzun zamandır aradığım Dune serisi kutu setini uygun fiyata bulup hemen sipariş verdim. Kitapların kapak baskıları çok canlı ve yazı puntosu gözü hiç yormuyor. HepsiJET ile iki günde tertemiz elime ulaştı. Bilim kurgu klasiklerini kütüphanesine katmak isteyenlere tavsiye ederim.",
+        "avatar": "/static/avatars/women/1.jpg",
+        "product_image": "/static/products/book_damaged.jpg"
+    },
+    {
+        "id": 43,
+        "name": "Kerem Bulut",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "North Face Su Geçirmez Outdoor Mont",
+        "rating": 9,
+        "comment": "Kayseri Melikgazi'de kış şartlarında kullanmak için aldığım North Face mont hafifliğine rağmen inanılmaz sıcak tutuyor. Yağmur ve kar yağışında dış yüzeyi suyu anında kaydırıyor. Yurtiçi Kargo teslimatı tam vaktinde gerçekleşti. Kaliteli bir kışlık mont arayanlar hiç düşünmeden alabilir.",
+        "avatar": "/static/avatars/men/2.jpg",
+        "product_image": "/static/products/jacket_good.jpg"
+    },
+    {
+        "id": 44,
+        "name": "Melis Özkan",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Philips Azur Buharlı Ütü",
+        "rating": 8,
+        "comment": "İstanbul Kadıköy'deki evimizde ütü yapma süresini yarı yarıya düşüren harika bir cihaz. Otomatik kapanma özelliği unutkanlık durumlarında büyük güven veriyor ve su haznesi tek dolumla tüm çamaşırları bitiriyor. MNG Kargo ile sorunsuz teslim aldım. Sadece biraz ağır ama buhar gücü bunu telafi ediyor.",
+        "avatar": "/static/avatars/women/2.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 45,
+        "name": "Oğuzhan Yavuz",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Adidas Originals Sırt Çantası",
+        "rating": 3,
+        "comment": "Ankara Çankaya adresime gelen Adidas sırt çantasının iç astarı yırtık çıktı ve omuz askısı ayar tokası ilk çekişte kırıldı. Fotoğraflarda göründüğünden çok daha küçük ve kalitesiz bir malzemesi var. Aras Kargo ile gelen ürünü hiç kullanmadan geri paketledim. Ücret iadesinin bir an önce yapılmasını bekliyorum.",
+        "avatar": "/static/avatars/men/3.jpg",
+        "product_image": "/static/products/backpack_torn.jpg"
+    },
+    {
+        "id": 46,
+        "name": "Büşra Şahin",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Kablosuz Kulaklık",
+        "rating": 10,
+        "comment": "İzmir Bornova'daki açık ofis ortamında odaklanmak için aldığım Sony WH-1000XM5 kulaklık dış sesleri bıçak gibi kesiyor. Çoklu cihaz desteği sayesinde bilgisayarda müzik dinlerken telefona gelen aramaya otomatik geçiyor. Trendyol Express ile 24 saatte elime ulaştı. Konfor ve ses kalitesi açısından zirvede bir model.",
+        "avatar": "/static/avatars/women/3.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 47,
+        "name": "Murat Aydın",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Spor Ayakkabı",
+        "rating": 8,
+        "comment": "Bursa Nilüfer'de günlük kullanımda ayağımı hiç sıkmayan ve çok şık duran bir spor ayakkabı. Taban yüksekliği hem duruşu destekliyor hem de sert zeminlerde darbe emici görev görüyor. HepsiJET kuryesi paketi zamanında teslim etti. Numara seçerken tam kendi numaranızı alabilirsiniz.",
+        "avatar": "/static/avatars/men/4.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 48,
+        "name": "Ceren Yılmaz",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Stanley Termos 1.3 Litre Klasik",
+        "rating": 9,
+        "comment": "Antalya Muratpaşa'da sahil kamplarında kullanmak için aldığımız Stanley termos soğuk içecekleri iki gün boyunca buz gibi tutuyor. Paslanmaz çelik yapısı koku yapmıyor ve temizlemesi oldukça kolay. Yurtiçi Kargo ile hasarsız teslim edildi. Bir kere alıp yıllarca kullanabileceğiniz sağlam bir ürün.",
+        "avatar": "/static/avatars/women/4.jpg",
+        "product_image": "/static/products/thermos_good.jpg"
+    },
+    {
+        "id": 49,
+        "name": "Tolga Kaya",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Klavye",
+        "rating": 2,
+        "comment": "İstanbul Beşiktaş'taki ofisim için sipariş verdiğim Logitech MX Mechanical klavyenin kasa köşesi yamulmuş ve USB-C şarj kablosu kopuk çıktı. Tuşların bazıları basılı kalıyor ve Bluetooth bağlantısı sürekli kesiliyor. Sürat Kargo paketi ezilmiş halde getirdi, tutanak tutturdum. Acil değişim veya iade talep ediyorum.",
+        "avatar": "/static/avatars/men/5.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 50,
+        "name": "Ece Demir",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Karaca Hatır Türk Kahvesi Makinesi",
+        "rating": 10,
+        "comment": "Eskişehir Odunpazarı'ndaki yeni evimiz için çeyiz seti olarak aldığımız Karaca Hatır kahve makinesi harika çalışıyor. Sesli uyarı sistemi ve otomatik kapanma özelliği sayesinde başında beklemenize gerek kalmıyor. MNG Kargo ile sağlam ambalajda teslim edildi. Hem tasarımı çok zarif hem de kahvenin tadı tam kıvamında.",
+        "avatar": "/static/avatars/women/5.jpg",
+        "product_image": "/static/products/coffeemaker_good.jpg"
+    },
+    {
+        "id": 51,
+        "name": "Serkan Çelik",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Monitör",
+        "rating": 1,
+        "comment": "Konya Selçuklu adresime gelen Samsung Odyssey G5 monitörün paneli ortadan çatlak çıktı ve ekranın yarısı tamamen siyah görünüyor. Kutu içindeki strafor köpük kırılmış haldeydi, kargo sürecinde ağır darbe almış. Aras Kargo görevlisine durumu bildirdim ve iade kaydı açtım. Mağduriyetimin hemen giderilmesini bekliyorum.",
+        "avatar": "/static/avatars/men/6.jpg",
+        "product_image": "/static/products/monitor_broken.jpg"
+    },
+    {
+        "id": 52,
+        "name": "Hande Kurt",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Hoparlör",
+        "rating": 9,
+        "comment": "Trabzon Ortahisar'da arkadaşlarla pikniğe giderken yanımızdan ayırmadığımız Anker hoparlör açık alanda bile çok net ses veriyor. Şarj göstergesi ve sağlam kauçuk dış kaplaması dış mekan kullanımı için ideal. Trendyol Express ile ertesi gün kapıma geldi. Fiyatının çok üzerinde bir ses kalitesi sunuyor.",
+        "avatar": "/static/avatars/women/6.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 53,
+        "name": "Onur Arslan",
+        "gender": "male",
+        "category": "books",
+        "product_name": "Dune Serisi Özel Kutu Seti",
+        "rating": 8,
+        "comment": "Gaziantep Şahinbey'deki kütüphaneme eklediğim Dune serisi özel kutu seti harika bir baskı kalitesine sahip. Kutu tasarımı kitapları tozdan koruyor ve cilt kapakları oldukça dayanıklı. HepsiJET kuryesi paketi hiç ezmeden teslim etti. Seriyi baştan okumak isteyenler için en ideal baskı.",
+        "avatar": "/static/avatars/men/7.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 54,
+        "name": "Seda Acar",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "North Face Su Geçirmez Outdoor Mont",
+        "rating": 10,
+        "comment": "Adana Seyhan'dan yayla gezileri için aldığım North Face mont rüzgar ve yağmur korumasıyla beklentimi fazlasıyla aştı. Koltuk altı havalandırma fermuarları yürüyüş sırasında terlemeyi önlüyor. Yurtiçi Kargo ile hızlı ve orijinal etiketleriyle teslim edildi. Kesinlikle ömürlük bir dış giyim parçası.",
+        "avatar": "/static/avatars/women/7.jpg",
+        "product_image": "/static/products/jacket_good.jpg"
+    },
+    {
+        "id": 55,
+        "name": "Kaan Yıldırım",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Philips Azur Buharlı Ütü",
+        "rating": 2,
+        "comment": "Samsun Atakum adresime gelen Philips Azur ütünün arka su dolum kapağı kırık çıktı ve tabanından kahverengi paslı su akıtıyor. Kutu daha önce açılıp tekrar bantlanmış gibi duruyordu. PTT Kargo ile teslim aldığım bu kusurlu ürünü kesinlikle kullanamam. Acil ücret iadesi talep ediyorum.",
+        "avatar": "/static/avatars/men/8.jpg",
+        "product_image": "/static/products/iron_broken.jpg"
+    },
+    {
+        "id": 56,
+        "name": "Aslı Özdemir",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Adidas Originals Sırt Çantası",
+        "rating": 9,
+        "comment": "Mersin Yenişehir'de üniversite derslerime giderken kitaplarımı ve tabletimi taşımak için aldığım Adidas sırt çantası çok kullanışlı. Dikiş kalitesi ve fermuar sağlamlığı günlük yoğun kullanıma tamamen uygun. MNG Kargo ile iki günde sorunsuz elime ulaştı. Rengi ve duruşu çok şık.",
+        "avatar": "/static/avatars/women/8.jpg",
+        "product_image": "/static/products/backpack_torn.jpg"
+    },
+    {
+        "id": 57,
+        "name": "Uğur Koç",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Kablosuz Kulaklık",
+        "rating": 9,
+        "comment": "Kayseri Melikgazi'deki ev stüdyomda referans dinlemeleri ve günlük kullanım için aldığım Sony WH-1000XM5 kulaklık kristal netliğinde ses veriyor. Hızlı şarj özelliğiyle üç dakikalık şarjda saatlerce kullanım sunması hayat kurtarıcı. Aras Kargo ile hasarsız teslim edildi. Piyasadaki en iyi kablosuz kulaklıklardan biri.",
+        "avatar": "/static/avatars/men/9.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 58,
+        "name": "Pınar Güneş",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Spor Ayakkabı",
+        "rating": 8,
+        "comment": "İstanbul Kadıköy'de gün boyu ayakta çalıştığım için aldığım Nike Air Max 270 spor ayakkabı yorgunluk hissini ciddi oranda azalttı. File üst yüzeyi ayağın nefes almasını sağlıyor ve taban tutuşu ıslak zeminde bile güvenli. Trendyol Express ile ertesi gün kapıma geldi. Çok rahat bir ayakkabı.",
+        "avatar": "/static/avatars/women/9.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 59,
+        "name": "Volkan Polat",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Stanley Termos 1.3 Litre Klasik",
+        "rating": 3,
+        "comment": "Ankara Çankaya adresime sipariş verdiğim Stanley termosun alt tabanı ezik geldiği için masada düz durmuyor ve sallanıyor. Ayrıca kapağın içindeki conta lastiği yırtık olduğu için yan yatırınca sızdırma yapıyor. Sürat Kargo paketi özensiz taşınmıştı. Sağlam ürünle değişim yapılmasını istiyorum.",
+        "avatar": "/static/avatars/men/10.jpg",
+        "product_image": "/static/products/thermos_dented.jpg"
+    },
+    {
+        "id": 60,
+        "name": "Derya Tekin",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Klavye",
+        "rating": 10,
+        "comment": "İzmir Bornova'daki ev ofisimde yazı yazmayı keyfe dönüştüren harika bir mekanik klavye. Düşük profilli tuşları sayesinde bilek desteği kullanmadan bile çok rahat yazabiliyorum. HepsiJET ile güvenlik bandı kapalı şekilde teslim aldım. Pil ömrü ve malzeme kalitesi gerçekten kusursuz.",
+        "avatar": "/static/avatars/women/10.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 61,
+        "name": "Ahmet Yılmaz",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Karaca Hatır Türk Kahvesi Makinesi",
+        "rating": 8,
+        "comment": "Bursa Nilüfer'deki ofis mutfağımız için aldığımız Karaca Hatır kahve makinesi pratikliğiyle herkesin favorisi oldu. Ölçü kaşığı ve temizleme fırçasıyla birlikte eksiksiz geldi, kahveyi yakmadan tam kıvamında pişiriyor. Yurtiçi Kargo ile sorunsuz teslim edildi. Fiyatına göre oldukça başarılı bir makine.",
+        "avatar": "/static/avatars/men/11.jpg",
+        "product_image": "/static/products/coffeemaker_good.jpg"
+    },
+    {
+        "id": 62,
+        "name": "Zeynep Kaya",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Monitör",
+        "rating": 9,
+        "comment": "Antalya Muratpaşa'daki çalışma masama kurduğum Samsung Odyssey G5 monitör kavisli ekranıyla oyun ve film deneyimini bambaşka bir boyuta taşıdı. Menü arayüzü çok pratik ve bağlantı portları kolay erişilebilir konumda. MNG Kargo ile hasarsız teslim aldım. Kesinlikle tavsiye ederim.",
+        "avatar": "/static/avatars/women/11.jpg",
+        "product_image": "/static/products/monitor_good.jpg"
+    },
+    {
+        "id": 63,
+        "name": "Mehmet Demir",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Hoparlör",
+        "rating": 2,
+        "comment": "İstanbul Beşiktaş adresime gelen Anker hoparlörün bataryası hiç şarj tutmuyor, kabloyu çıkardığım anda cihaz kapanıyor. Ses tuşlarından biri içine göçmüş halde kutudan çıktı. Aras Kargo teslimatında gecikme yaşadım ve bozuk ürünle karşılaştım. İade talebimin onaylanmasını bekliyorum.",
+        "avatar": "/static/avatars/men/12.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 64,
+        "name": "Elif Arslan",
+        "gender": "female",
+        "category": "books",
+        "product_name": "Dune Serisi Özel Kutu Seti",
+        "rating": 9,
+        "comment": "Eskişehir Odunpazarı'ndaki kitaplığıma eklediğim Dune serisi kutu seti harika bir koruyucu kutu içinde geldi. Sayfaların kağıt kalitesi çok yüksek ve cilt sırtları açılmaya karşı oldukça dayanıklı. Trendyol Express ile ertesi gün elime ulaştı. Okuma keyfini zirveye taşıyan özel bir set.",
+        "avatar": "/static/avatars/women/12.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 65,
+        "name": "Caner Öztürk",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "North Face Su Geçirmez Outdoor Mont",
+        "rating": 8,
+        "comment": "Konya Selçuklu'nun soğuk kış sabahlarında işe giderken giydiğim North Face mont rüzgar geçirmez yapısıyla çok konforlu. Fermuarları kolay açılıp kapanıyor ve iç cepleri oldukça kullanışlı. HepsiJET ile sorunsuz teslim aldım. Kaliteli bir mont arayanlara gönül rahatlığıyla öneririm.",
+        "avatar": "/static/avatars/men/13.jpg",
+        "product_image": "/static/products/jacket_good.jpg"
+    },
+    {
+        "id": 66,
+        "name": "Selin Aydın",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Philips Azur Buharlı Ütü",
+        "rating": 10,
+        "comment": "Trabzon Ortahisar'daki evimizde ütü yapmayı çok kolaylaştıran güçlü ve ergonomik bir ütü. Sürekli buhar çıkışı hiç kesilmiyor ve dikey ütüleme özelliği perdelerde bile harika sonuç veriyor. Yurtiçi Kargo ile sıfır hasarla elime ulaştı. Kesinlikle verdiğim parayı hak ediyor.",
+        "avatar": "/static/avatars/women/13.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 67,
+        "name": "Burak Şahin",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Adidas Originals Sırt Çantası",
+        "rating": 9,
+        "comment": "Gaziantep Şahinbey'de günlük iş ve spor eşyalarımı taşımak için aldığım Adidas sırt çantası çok sağlam ve geniş. Omuz askılarındaki dolgu malzemesi ağır yüklerde bile omuzları acıtmıyor. MNG Kargo ile iki günde teslim aldım. Sade tasarımı her kıyafetle uyum sağlıyor.",
+        "avatar": "/static/avatars/men/14.jpg",
+        "product_image": "/static/products/backpack_good.jpg"
+    },
+    {
+        "id": 68,
+        "name": "Deniz Yıldız",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Kablosuz Kulaklık",
+        "rating": 2,
+        "comment": "Adana Seyhan adresime gelen Sony WH-1000XM5 kulaklığın kafa bandı ayar mekanizması kırık çıktı ve sağ tarafı gevşek sallanıyor. Kutu içindeki koruma kartonu yırtılmıştı ve kulaklık üzerinde parmak izleri vardı. Sürat Kargo ile gelen bu kusurlu ürünü iade edeceğim. Ücret iadesinin hızla yapılmasını istiyorum.",
+        "avatar": "/static/avatars/women/14.jpg",
+        "product_image": "/static/products/headphones_broken.jpg"
+    },
+    {
+        "id": 69,
+        "name": "Emre Kılıç",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Spor Ayakkabı",
+        "rating": 9,
+        "comment": "Samsun Atakum sahilinde yürüyüş ve koşu için aldığım Nike Air Max 270 spor ayakkabı yastıklama konforuyla harika. Ayağı terletmeyen dokusu ve hafif tabanı sayesinde saatlerce giysem bile yorgunluk hissetmiyorum. Aras Kargo ile zamanında teslim edildi. Kesinlikle tekrar tercih edeceğim bir model.",
+        "avatar": "/static/avatars/men/15.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 70,
+        "name": "Gizem Çelik",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Stanley Termos 1.3 Litre Klasik",
+        "rating": 10,
+        "comment": "Mersin Yenişehir'de doğa yürüyüşlerinde kullandığımız Stanley termos sıcak ve soğuk tutma performansıyla beklentimizin çok üzerinde çıktı. Kapak mekanizması sızdırmazlık konusunda çok güvenilir ve dış gövdesi darbelere dayanıklı. Trendyol Express ile bir günde elime ulaştı. Her evde bulunması gereken sağlam bir ürün.",
+        "avatar": "/static/avatars/women/15.jpg",
+        "product_image": "/static/products/thermos_dented.jpg"
+    },
+    {
+        "id": 71,
+        "name": "Hakan Aksoy",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Klavye",
+        "rating": 9,
+        "comment": "Kayseri Melikgazi'deki çalışma masamda hem Windows hem Linux sistemler arasında tek tuşla geçiş yapabildiğim muhteşem bir klavye. Tuş tepkisi çok net ve gövde ağırlığı masada kaymasını tamamen engelliyor. HepsiJET ile sorunsuz teslim aldım. Uzun saatler bilgisayar başında çalışanlara kesinlikle öneririm.",
+        "avatar": "/static/avatars/men/16.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 72,
+        "name": "İrem Koç",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Karaca Hatır Türk Kahvesi Makinesi",
+        "rating": 2,
+        "comment": "İstanbul Kadıköy adresime gelen Karaca kahve makinesi suyu kaynatmadan uyarı veriyor ve kahve tamamen köpüksüz kalıyor. Cezve tabanında üretim hatası gibi görünen pürüzler var. Yurtiçi Kargo ile gelen ürünü iki kez denedim ama sonuç değişmedi. İade talebi oluşturdum, paramın iadesini bekliyorum.",
+        "avatar": "/static/avatars/women/16.jpg",
+        "product_image": "/static/products/coffeemaker_broken.jpg"
+    },
+    {
+        "id": 73,
+        "name": "Kerem Bulut",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Monitör",
+        "rating": 8,
+        "comment": "Ankara Çankaya'daki oyun ve kurgu bilgisayarım için aldığım Samsung Odyssey G5 monitör 2K çözünürlüğüyle çok keskin görüntü veriyor. Kavisli ekran yapısı göz yorgunluğunu azaltıyor ve renk geçişleri oldukça başarılı. MNG Kargo ile sağlam kutuda teslim edildi. Fiyat-performans açısından çok iyi bir ekran.",
+        "avatar": "/static/avatars/men/17.jpg",
+        "product_image": "/static/products/monitor_good.jpg"
+    },
+    {
+        "id": 74,
+        "name": "Melis Özkan",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Hoparlör",
+        "rating": 10,
+        "comment": "İzmir Bornova'daki evimde hem film izlerken hem müzik dinlerken kullandığım Anker hoparlör stereo eşleştirme özelliğiyle harika ses sahnesi kuruyor. Şarjı günlerce bitmiyor ve kompakt boyutu sayesinde çantada kolayca taşınıyor. Aras Kargo ile ertesi gün elime ulaştı. Kesinlikle çok memnun kaldım.",
+        "avatar": "/static/avatars/women/17.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 75,
+        "name": "Oğuzhan Yavuz",
+        "gender": "male",
+        "category": "books",
+        "product_name": "Dune Serisi Özel Kutu Seti",
+        "rating": 1,
+        "comment": "Bursa Nilüfer adresime gelen Dune serisi kitap setinin dış kutusu parçalanmış ve üçüncü kitabın sayfaları nem almış gibi dalgalanmış çıktı. Paketleme sırasında hiç koruyucu malzeme kullanılmamış. PTT Kargo paketi zaten geç teslim etti, bir de hasarlı ürünle uğraşıyorum. Sağlam set ile değişim istiyorum.",
+        "avatar": "/static/avatars/men/18.jpg",
+        "product_image": "/static/products/book_damaged.jpg"
+    },
+    {
+        "id": 76,
+        "name": "Büşra Şahin",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "North Face Su Geçirmez Outdoor Mont",
+        "rating": 9,
+        "comment": "Antalya Muratpaşa'dan kış tatili için aldığım North Face mont hafif yapısı ve yüksek ısı yalıtımıyla harika bir deneyim sundu. Rüzgarlı havalarda bile soğuğu hiç içeri almıyor ve kapüşonu başı çok iyi koruyor. Trendyol Express ile hızlıca teslim aldım. Kalitesini her detayında hissettiren bir mont.",
+        "avatar": "/static/avatars/women/18.jpg",
+        "product_image": "/static/products/jacket_good.jpg"
+    },
+    {
+        "id": 77,
+        "name": "Murat Aydın",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Philips Azur Buharlı Ütü",
+        "rating": 2,
+        "comment": "İstanbul Beşiktaş adresime gelen Philips Azur ütü ısınmıyor ve buhar düğmesine basınca sadece soğuk su damlatıyor. Kutu içindeki garanti belgesi eksik çıktı ve kablosunda ezilme izi vardı. HepsiJET ile gelen bu arızalı ürünü kutusuna geri koydum. Acil ücret iadesi talep ediyorum.",
+        "avatar": "/static/avatars/men/19.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 78,
+        "name": "Ceren Yılmaz",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Adidas Originals Sırt Çantası",
+        "rating": 8,
+        "comment": "Eskişehir Odunpazarı'nda günlük işe gidip gelirken kullandığım Adidas sırt çantası geniş iç hacmiyle tüm eşyalarımı düzenli tutuyor. Yağmurlu havalarda içindeki eşyaları ıslatmıyor ve fermuarları çok akıcı çalışıyor. Yurtiçi Kargo ile sorunsuz teslim edildi. Günlük kullanım için ideal bir çanta.",
+        "avatar": "/static/avatars/women/19.jpg",
+        "product_image": "/static/products/backpack_good.jpg"
+    },
+    {
+        "id": 79,
+        "name": "Tolga Kaya",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Kablosuz Kulaklık",
+        "rating": 10,
+        "comment": "Konya Selçuklu'daki ofisimde gürültülü ortamdan izole olmak için aldığım Sony WH-1000XM5 kulaklık beklentimin ötesinde bir sessizlik sunuyor. Ses dengesi çok doğal, baslar boğmadan derin geliyor ve pil ömrü harika. MNG Kargo ile 24 saatte teslim aldım. Kesinlikle piyasadaki en iyi modellerden biri.",
+        "avatar": "/static/avatars/men/20.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 80,
+        "name": "Ece Demir",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Spor Ayakkabı",
+        "rating": 9,
+        "comment": "Trabzon Ortahisar'da günlük yürüyüşlerimde giydiğim Nike Air Max 270 spor ayakkabı ayağıma tam uyum sağladı. Yumuşak iç tabanı uzun yürüyüşlerde bile konforunu kaybetmiyor ve tasarımı çok modern görünüyor. Aras Kargo ile hızlı teslim edildi. Rahat ve şık bir spor ayakkabı arayanlara öneririm.",
+        "avatar": "/static/avatars/women/20.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 81,
+        "name": "Serkan Çelik",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Stanley Termos 1.3 Litre Klasik",
+        "rating": 9,
+        "comment": "Gaziantep Şahinbey'de balık tutmaya giderken yanımıza aldığımız Stanley termos çayımızı ertesi sabaha kadar sıcak tutmayı başardı. Dış gövdesi çizilmelere karşı çok dayanıklı ve tutma sapı oldukça sağlam. Trendyol Express ile zamanında teslim edildi. Ömür boyu kullanılabilecek harika bir ekipman.",
+        "avatar": "/static/avatars/men/1.jpg",
+        "product_image": "/static/products/thermos_good.jpg"
+    },
+    {
+        "id": 82,
+        "name": "Hande Kurt",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Klavye",
+        "rating": 2,
+        "comment": "Adana Seyhan adresime gelen Logitech MX Mechanical klavyenin alt yükseltme ayaklarından biri kırık çıktı ve Enter tuşu takılı kalıyor. Kutu güvenlik etiketi yırtılmıştı, sanki iade edilmiş ürün gönderilmiş. Sürat Kargo ile gelen bu defolu ürünü kabul etmiyorum. Ücret iadesinin hızlıca yapılmasını bekliyorum.",
+        "avatar": "/static/avatars/women/1.jpg",
+        "product_image": "/static/products/keyboard_broken.jpg"
+    },
+    {
+        "id": 83,
+        "name": "Onur Arslan",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Karaca Hatır Türk Kahvesi Makinesi",
+        "rating": 9,
+        "comment": "Samsun Atakum'daki evimizde misafirlerimize tek seferde bol köpüklü Türk kahvesi ikram etmemizi sağlayan harika bir makine. Cezvesi hafif ve ergonomik, yıkaması da oldukça pratik. HepsiJET ile ertesi gün hasarsız elime ulaştı. Kahve keyfini pratikleştiren çok başarılı bir ürün.",
+        "avatar": "/static/avatars/men/2.jpg",
+        "product_image": "/static/products/coffeemaker_good.jpg"
+    },
+    {
+        "id": 84,
+        "name": "Seda Acar",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Monitör",
+        "rating": 9,
+        "comment": "Mersin Yenişehir'deki ev ofisimde hem iş hem oyun için kullandığım Samsung Odyssey G5 monitör yüksek yenileme hızıyla gözü hiç yormuyor. İnce çerçeve tasarımı masada çok şık duruyor ve kurulumu tornavida bile gerektirmeden saniyeler içinde tamamlandı. Yurtiçi Kargo ile sorunsuz teslim aldım. Harika bir monitör.",
+        "avatar": "/static/avatars/women/2.jpg",
+        "product_image": "/static/products/monitor_broken.jpg"
+    },
+    {
+        "id": 85,
+        "name": "Kaan Yıldırım",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Hoparlör",
+        "rating": 8,
+        "comment": "Kayseri Melikgazi'deki garaj atölyemde çalışırken müzik dinlemek için aldığım Anker hoparlör toza ve suya dayanıklı yapısıyla tam aradığım ürün. Ses seviyesi geniş alanda bile gayet yeterli ve bataryası şarj derdi yaşatmıyor. MNG Kargo ile hızlı teslim edildi. Fiyat-performans ürünü.",
+        "avatar": "/static/avatars/men/3.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 86,
+        "name": "Aslı Özdemir",
+        "gender": "female",
+        "category": "books",
+        "product_name": "Dune Serisi Özel Kutu Seti",
+        "rating": 10,
+        "comment": "İstanbul Kadıköy adresime gelen Dune serisi özel kutu seti kalın karton koruma kutusu sayesinde sıfır hasarla ulaştı. Kitapların kapak dokusu ve sayfa düzeni koleksiyonluk kalitede hazırlanmış. Aras Kargo ile bir günde elime geçti. Bilim kurgu severler için muhteşem bir hediye seçeneği.",
+        "avatar": "/static/avatars/women/3.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 87,
+        "name": "Uğur Koç",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "North Face Su Geçirmez Outdoor Mont",
+        "rating": 2,
+        "comment": "Ankara Çankaya adresime gelen North Face montun iç polar astarı yırtık çıktı ve sol cep fermuarı hiç kapanmıyor. Kargo poşeti sağlamdı, doğrudan depodan defolu ürün gönderilmiş. Trendyol Express ile gelen ürünü hiç giymeden iade kutusuna koydum. Paramın eksiksiz iadesini talep ediyorum.",
+        "avatar": "/static/avatars/men/4.jpg",
+        "product_image": "/static/products/jacket_torn.jpg"
+    },
+    {
+        "id": 88,
+        "name": "Pınar Güneş",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Philips Azur Buharlı Ütü",
+        "rating": 9,
+        "comment": "İzmir Bornova'daki evimizde en zorlu kırışıklıkları bile saniyeler içinde açan güçlü bir buharlı ütü. Tabanı kumaşlara yapışmıyor ve damlatmama özelliği sayesinde açık renkli gömleklerde leke bırakmıyor. HepsiJET ile sorunsuz teslim aldım. Uzun ömürlü ve güvenilir bir ütü arayanlara tavsiye ederim.",
+        "avatar": "/static/avatars/women/4.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 89,
+        "name": "Volkan Polat",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Adidas Originals Sırt Çantası",
+        "rating": 8,
+        "comment": "Bursa Nilüfer'de günlük bisiklet sürüşlerimde ve kısa seyahatlerde kullandığım Adidas sırt çantası çok hafif ve dengeli. Fermuarları sağlam, dikiş yerleri gerginliğe karşı dayanıklı görünüyor. Yurtiçi Kargo ile iki günde elime ulaştı. Sade ve kullanışlı bir sırt çantası.",
+        "avatar": "/static/avatars/men/5.jpg",
+        "product_image": "/static/products/backpack_good.jpg"
+    },
+    {
+        "id": 90,
+        "name": "Derya Tekin",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Kablosuz Kulaklık",
+        "rating": 9,
+        "comment": "Antalya Muratpaşa'dan uçak yolculukları için aldığım Sony WH-1000XM5 kulaklık motor gürültüsünü tamamen bastırıyor. Kulak pedleri çok yumuşak olduğu için gözlükle kullanırken bile baskı yapmıyor. MNG Kargo ile orijinal kutusunda hasarsız teslim aldım. Ses kalitesi ve konforu kesinlikle harika.",
+        "avatar": "/static/avatars/women/5.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 91,
+        "name": "Ahmet Yılmaz",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Spor Ayakkabı",
+        "rating": 2,
+        "comment": "İstanbul Beşiktaş adresime gelen Nike Air Max 270 spor ayakkabının sağ teki teşhir ürünü gibi kirli ve tabanı aşınmış çıktı. Ayrıca yan file kısmında küçük bir yırtık fark ettim. Aras Kargo ile gelen bu kusurlu ürünü kesinlikle giymem, iade talebi oluşturdum. Acil ücret iadesi bekliyorum.",
+        "avatar": "/static/avatars/men/6.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 92,
+        "name": "Zeynep Kaya",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Stanley Termos 1.3 Litre Klasik",
+        "rating": 10,
+        "comment": "Eskişehir Odunpazarı'nda kış kamplarında kullandığımız Stanley termos sıcak suyu 24 saatten fazla koruyarak bizi hayran bıraktı. Çelik gövdesi çok sağlam ve kapağı sızdırma yapmıyor. PTT Kargo ile sorunsuz teslim edildi. Kalitesine sonuna kadar güvenebileceğiniz bir ürün.",
+        "avatar": "/static/avatars/women/6.jpg",
+        "product_image": "/static/products/thermos_good.jpg"
+    },
+    {
+        "id": 93,
+        "name": "Mehmet Demir",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Klavye",
+        "rating": 9,
+        "comment": "Konya Selçuklu'daki yazılım ofisimde kullandığım Logitech MX Mechanical klavye tuş hissiyatı ve sağlam metal kasasıyla çok profesyonel bir deneyim sunuyor. Kablosuz alıcısı gecikmesiz çalışıyor ve şarjı haftalarca gidiyor. Trendyol Express ile ertesi gün elime ulaştı. Kesinlikle tavsiye ederim.",
+        "avatar": "/static/avatars/men/7.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 94,
+        "name": "Elif Arslan",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Karaca Hatır Türk Kahvesi Makinesi",
+        "rating": 8,
+        "comment": "Trabzon Ortahisar'daki evimizde her sabah pratik şekilde bol köpüklü kahve yapmamızı sağlayan güzel bir makine. Sütlü içecek hazırlama özelliği de oldukça başarılı çalışıyor. HepsiJET ile hasarsız teslim aldım. Hem kullanımı kolay hem de temizliği zahmetsiz.",
+        "avatar": "/static/avatars/women/7.jpg",
+        "product_image": "/static/products/coffeemaker_good.jpg"
+    },
+    {
+        "id": 95,
+        "name": "Caner Öztürk",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Monitör",
+        "rating": 2,
+        "comment": "Gaziantep Şahinbey adresime gelen Samsung Odyssey G5 monitörün güç adaptörü arızalı çıktı ve ekran görüntüsü sürekli gidip geliyor. Ekran çerçevesinin alt kısmında açık bir boşluk var. Sürat Kargo ile gelen ürünü test eder etmez kutusuna geri koydum. İade sürecinin hızla tamamlanmasını istiyorum.",
+        "avatar": "/static/avatars/men/8.jpg",
+        "product_image": "/static/products/monitor_broken.jpg"
+    },
+    {
+        "id": 96,
+        "name": "Selin Aydın",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Hoparlör",
+        "rating": 9,
+        "comment": "Adana Seyhan'daki terasımızda akşamları müzik dinlemek için aldığım Anker hoparlör net vokalleri ve güçlü baslarıyla beklentimi fazlasıyla karşıladı. Tasarımı çok şık ve batarya ömrü gerçekten uzun. Yurtiçi Kargo ile bir günde elime ulaştı. Taşınabilir ses sistemi arayanlara öneririm.",
+        "avatar": "/static/avatars/women/8.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 97,
+        "name": "Burak Şahin",
+        "gender": "male",
+        "category": "books",
+        "product_name": "Dune Serisi Özel Kutu Seti",
+        "rating": 9,
+        "comment": "Samsun Atakum'daki kütüphanem için sipariş ettiğim Dune serisi kutu seti özenli paketleme sayesinde köşeleri bile bükülmeden teslim edildi. Çeviri ve baskı kalitesi çok başarılı, okuması oldukça keyifli. MNG Kargo ile iki günde elime ulaştı. Bilim kurgu tutkunları için harika bir set.",
+        "avatar": "/static/avatars/men/9.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 98,
+        "name": "Deniz Yıldız",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "North Face Su Geçirmez Outdoor Mont",
+        "rating": 10,
+        "comment": "Mersin Yenişehir'den doğa yürüyüşleri için aldığım North Face mont hafifliği ve rüzgar korumasıyla muhteşem bir konfor sağlıyor. Yağmur altında bile suyu tamamen dışarıda tutuyor ve bedeni tam uydu. Aras Kargo ile sorunsuz teslim aldım. Kesinlikle uzun yıllar giyilecek kaliteli bir mont.",
+        "avatar": "/static/avatars/women/9.jpg",
+        "product_image": "/static/products/jacket_torn.jpg"
+    },
+    {
+        "id": 99,
+        "name": "Emre Kılıç",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Philips Azur Buharlı Ütü",
+        "rating": 9,
+        "comment": "Kayseri Melikgazi'deki evimizde kalın kumaşlı pantolon ve gömlekleri bile tek geçişte ütüleyen çok güçlü bir cihaz. Su haznesi geniş ve buhar ayarı çok hassas çalışıyor. Trendyol Express ile ertesi gün kapıma geldi. Kaliteli bir buharlı ütü arayan herkese tavsiye ederim.",
+        "avatar": "/static/avatars/men/10.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 100,
+        "name": "Gizem Çelik",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Adidas Originals Sırt Çantası",
+        "rating": 9,
+        "comment": "İstanbul Kadıköy'de günlük işe ve spora giderken kullandığım Adidas sırt çantası geniş bölmeleri ve sağlam dikişleriyle çok kullanışlı. Omuz askıları konforlu ve kumaşı kolay temizleniyor. HepsiJET ile hızlıca teslim aldım. Günlük kullanım için şık ve dayanıklı bir çanta.",
+        "avatar": "/static/avatars/women/10.jpg",
+        "product_image": "/static/products/backpack_good.jpg"
+    }
 ]

@@ -1,802 +1,1102 @@
 [
-  {
-    "name": "Sarah Jenkins",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/1.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-08-12 14:22:10",
-    "review": "The module on Large Language Models and prompt engineering completely changed my workflow. The hands-on Python labs were challenging but very rewarding.",
-    "rating": 9
-  },
-  {
-    "name": "Marcus Vance",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/2.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-08-14 09:45:33",
-    "review": "Good introduction to neural networks and PyTorch, though the deployment section felt a bit rushed. Still worth it for beginners.",
-    "rating": 7
-  },
-  {
-    "name": "Kyle Henderson",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/3.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-08-15 18:11:04",
-    "review": "Complete garbage. This scammer is just reading off outdated documentation from 2022. Do not waste your damn money on this trash.",
-    "rating": 1
-  },
-  {
-    "name": "Elena Rostova",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/4.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-08-16 21:10:05",
-    "review": "Best AI course I have taken so far. Building a RAG pipeline from scratch in the final project gave me the confidence to apply for ML roles.",
-    "rating": 10
-  },
-  {
-    "name": "David Chen",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/5.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-08-18 11:30:45",
-    "review": "Solid explanations of backpropagation and gradient descent. Having the Jupyter notebooks pre-configured saved me a lot of setup headaches.",
-    "rating": 8
-  },
-  {
-    "name": "Jessica Miller",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/6.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-08-19 16:05:19",
-    "review": "The instructor's accent is impossible to understand and the audio quality sucks. What a pathetic excuse for a professional course.",
-    "rating": 2
-  },
-  {
-    "name": "Aiden O'Connor",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/7.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-08-21 08:14:50",
-    "review": "Very well structured. I appreciated how they covered fine-tuning open-source models like Llama and Mistral on low VRAM GPUs.",
-    "rating": 9
-  },
-  {
-    "name": "Priya Patel",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/8.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-08-22 19:40:12",
-    "review": "Great theoretical foundation, especially the linear algebra refresher at the beginning. Could use more real-world computer vision examples though.",
-    "rating": 8
-  },
-  {
-    "name": "Bradford Cole",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/9.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-08-24 23:55:01",
-    "review": "Are you kidding me? Half the Python code throws dependency errors and nobody answers in the Q&A. Total rip-off, absolute bullshit.",
-    "rating": 1
-  },
-  {
-    "name": "Chloe Dubois",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/10.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-08-25 13:20:30",
-    "review": "Loved the section on Hugging Face transformers and tokenization. Everything was explained clearly without unnecessary academic jargon.",
-    "rating": 9
-  },
-  {
-    "name": "Liam Gallagher",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/11.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-08-27 10:02:18",
-    "review": "Decent content overall, but the pacing in the reinforcement learning chapter is way too fast. Had to pause and look up external tutorials.",
-    "rating": 6
-  },
-  {
-    "name": "Sofia Alvarez",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/12.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-08-28 17:48:22",
-    "review": "Finally a course that teaches proper data preprocessing and cleaning instead of just feeding clean Kaggle datasets into a model.",
-    "rating": 10
-  },
-  {
-    "name": "Tyler Durden",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/13.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-08-30 02:15:44",
-    "review": "Boring as hell. The guy talks like a robot and clearly doesn't know what he's doing. Worst purchase I've made all year.",
-    "rating": 2
-  },
-  {
-    "name": "Hannah Abbott",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/14.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-09-01 15:12:09",
-    "review": "The capstone project on building an autonomous AI agent was worth the price alone. Highly recommended for software engineers.",
-    "rating": 10
-  },
-  {
-    "name": "Noah Kim",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/15.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-09-02 12:33:51",
-    "review": "Good overview of diffusion models and LoRA training. Wish there was a bit more depth on quantization techniques.",
-    "rating": 8
-  },
-  {
-    "name": "Rachel Green",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/16.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-09-04 20:05:37",
-    "review": "Superficial crap. You can find way better tutorials on YouTube for free. Whoever wrote this curriculum is an idiot.",
-    "rating": 1
-  },
-  {
-    "name": "Ethan Hunt",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/17.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-09-05 09:18:26",
-    "review": "Clear, concise, and practical. Transitioned from backend development to an AI engineering role largely thanks to the portfolio projects here.",
-    "rating": 9
-  },
-  {
-    "name": "Maya Lin",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/18.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-09-07 14:50:11",
-    "review": "The vector database comparison (Pinecone vs Milvus vs Chroma) was super helpful for my current startup project.",
-    "rating": 9
-  },
-  {
-    "name": "Lucas Silva",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/19.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-09-08 22:41:03",
-    "review": "A bit too basic if you already have experience with Scikit-Learn and TensorFlow. Better suited for complete beginners.",
-    "rating": 6
-  },
-  {
-    "name": "Olivia Sterling",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/20.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-09-10 11:19:48",
-    "review": "Stop lying in the course description! You promised advanced MLOps and barely spent 10 minutes on Docker. Screw this.",
-    "rating": 2
-  },
-  {
-    "name": "Daniel Wright",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/21.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-09-11 16:27:39",
-    "review": "Excellent breakdown of attention mechanisms and transformer architecture. The visual animations made complex math easy to grasp.",
-    "rating": 10
-  },
-  {
-    "name": "Amara Okafor",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/22.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-09-13 08:55:14",
-    "review": "Very practical approach to API integration and cost optimization when using commercial LLM endpoints.",
-    "rating": 8
-  },
-  {
-    "name": "Jason Voorhees",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/23.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-09-14 23:10:59",
-    "review": "What a load of horseshit. Half the videos are just the guy debugging his own broken environment live. Unprofessional trash.",
-    "rating": 1
-  },
-  {
-    "name": "Zoe Kravitz",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/24.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-09-16 13:42:07",
-    "review": "Loved the exercises on evaluating LLM hallucinations and setting up automated guardrails. Very relevant for production.",
-    "rating": 9
-  },
-  {
-    "name": "Ryan Cooper",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/25.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-09-17 17:04:31",
-    "review": "The CUDA and PyTorch optimization tips alone saved me hours of training time on my local workstation.",
-    "rating": 9
-  },
-  {
-    "name": "Victoria Beckham",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/26.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-09-19 10:38:45",
-    "review": "Some quizzes have ambiguous questions, and a couple of external links are dead. Needs a minor update.",
-    "rating": 7
-  },
-  {
-    "name": "Kevin Malone",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/27.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-09-20 19:15:20",
-    "review": "I want a refund immediately. This is straight up theft, nothing works as shown and the instructor is a clueless moron.",
-    "rating": 1
-  },
-  {
-    "name": "Nadia Petrova",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/28.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-09-22 12:09:53",
-    "review": "Fantastic deep dive into embeddings and semantic search. Built an internal knowledge base search tool for my company right after.",
-    "rating": 10
-  },
-  {
-    "name": "Samir Patel",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/29.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-09-23 15:47:16",
-    "review": "Well paced and logically ordered. Moving from basic regression to deep neural networks felt completely natural.",
-    "rating": 8
-  },
-  {
-    "name": "Ashley Benson",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/30.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-09-25 21:33:40",
-    "review": "Useless garbage. Waste of time, waste of money. Don't fall for the fake 5-star reviews on this site.",
-    "rating": 2
-  },
-  {
-    "name": "Benjamin Franklin",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/31.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-09-26 09:28:12",
-    "review": "Great coverage of CNNs and transfer learning using ResNet and EfficientNet. Very clear code walkthroughs.",
-    "rating": 9
-  },
-  {
-    "name": "Grace Hopper",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/32.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-09-28 14:11:05",
-    "review": "The section on model quantization (GGUF, AWQ, GPTQ) was crystal clear. Finally got local models running smoothly on my laptop.",
-    "rating": 10
-  },
-  {
-    "name": "Connor McGregor",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/33.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-09-29 22:50:19",
-    "review": "Absolute dogshit course. The audio is full of background noise and the slides look like they were made by a 5-year-old.",
-    "rating": 1
-  },
-  {
-    "name": "Isabella Rossi",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/34.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-10-01 11:05:44",
-    "review": "Helpful course for getting up to speed with modern AI stacks, though I wished there was more focus on audio/speech models like Whisper.",
-    "rating": 7
-  },
-  {
-    "name": "Jack Sparrow",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/35.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-10-02 18:39:27",
-    "review": "The reinforcement learning with human feedback (RLHF) and DPO explanations were top notch. Very few courses explain this well.",
-    "rating": 9
-  },
-  {
-    "name": "Mia Khalifa",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/36.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-10-04 16:22:51",
-    "review": "Very clear teaching style. Even as someone coming from a non-CS background, I was able to follow all the Python scripts.",
-    "rating": 8
-  },
-  {
-    "name": "Trevor Phillips",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/37.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-10-05 03:14:08",
-    "review": "F*** this course. Zero support, broken GitHub repo, and completely outdated libraries. Total scam.",
-    "rating": 1
-  },
-  {
-    "name": "Clara Oswald",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/38.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-10-07 13:51:33",
-    "review": "Loved the practical tips on structuring multi-agent workflows and tool calling. Directly applicable to my daily job.",
-    "rating": 9
-  },
-  {
-    "name": "Arthur Pendragon",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/39.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-10-08 10:17:49",
-    "review": "Solid curriculum. Covers both classical ML algorithms and modern deep learning architectures without skipping important math.",
-    "rating": 8
-  },
-  {
-    "name": "Selena Gomez",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/40.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-10-10 19:45:02",
-    "review": "Mediocre at best. Spend your money elsewhere, this guy just rambles for 20 minutes without actually teaching anything useful.",
-    "rating": 4
-  },
-  {
-    "name": "Bruce Wayne",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/41.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-10-11 23:59:59",
-    "review": "Impressive depth on custom loss functions and training loop optimization in PyTorch. No fluff, straight to the engineering.",
-    "rating": 10
-  },
-  {
-    "name": "Diana Prince",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/42.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-10-13 12:30:15",
-    "review": "The ethics and bias mitigation module was unexpectedly insightful and well-researched. Great addition to a technical course.",
-    "rating": 8
-  },
-  {
-    "name": "Tony Stark",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/43.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-10-14 17:12:44",
-    "review": "Good stuff, though the UI of the demo apps built in Gradio and Streamlit could be cleaner. Backend logic is solid.",
-    "rating": 8
-  },
-  {
-    "name": "Natasha Romanoff",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/44.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-10-16 09:08:36",
-    "review": "Stop calling this an 'Advanced' course. It's basic copy-paste bullshit from OpenAI's official cookbook. Complete fraud.",
-    "rating": 2
-  },
-  {
-    "name": "Peter Parker",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/45.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-10-17 15:40:21",
-    "review": "Super helpful for my university thesis! The explanations on recurrent neural networks and LSTMs finally clicked for me.",
-    "rating": 9
-  },
-  {
-    "name": "Wanda Maximoff",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/46.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-10-19 20:19:55",
-    "review": "Great balance between theory and coding. You don't just import libraries; you actually implement key components from scratch first.",
-    "rating": 10
-  },
-  {
-    "name": "Steve Rogers",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/47.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-10-20 08:45:10",
-    "review": "A bit fast-paced for someone coming back to coding after a few years, so I had to rewatch several lectures, but the quality is undeniable.",
-    "rating": 7
-  },
-  {
-    "name": "Carol Danvers",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/48.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-10-22 14:55:30",
-    "review": "Pathetic content. Half the video screen is cut off in module 4 and nobody bothered to fix it. Garbage quality control.",
-    "rating": 2
-  },
-  {
-    "name": "Stephen Strange",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/49.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-10-23 18:02:47",
-    "review": "The dimensional reduction and PCA visualizations were brilliant. Really helped me understand high-dimensional embedding spaces.",
-    "rating": 9
-  },
-  {
-    "name": "Hope Van Dyne",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/50.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-10-25 11:37:19",
-    "review": "Very practical section on deploying FastAPI microservices for ML inference with Docker. Ready for production use.",
-    "rating": 9
-  },
-  {
-    "name": "Scott Lang",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/51.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-10-26 16:48:03",
-    "review": "Honestly, I was lost after week 3. They assume way too much prior calculus knowledge despite saying 'beginner friendly'.",
-    "rating": 5
-  },
-  {
-    "name": "Pepper Potts",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/52.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-10-28 13:14:28",
-    "review": "Clear ROI for our engineering team. We bought 5 licenses and everyone learned how to build reliable internal AI tools.",
-    "rating": 10
-  },
-  {
-    "name": "Bucky Barnes",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/53.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-10-29 21:25:41",
-    "review": "Total waste of bandwidth. Boring slides, monotonic voice, and useless toy examples that break in the real world.",
-    "rating": 3
-  },
-  {
-    "name": "Shuri Udaku",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/54.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-10-31 10:09:14",
-    "review": "Loved the computer vision object detection lab using YOLO and OpenCV. Fast, accurate, and very well explained.",
-    "rating": 9
-  },
-  {
-    "name": "Sam Wilson",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/55.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-01 15:33:50",
-    "review": "Good course, solid instructor. Nothing revolutionary if you read AI papers daily, but a great structured refresher.",
-    "rating": 8
-  },
-  {
-    "name": "Jane Foster",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/56.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-03 19:18:06",
-    "review": "The mathematical rigor combined with clean Pythonic code makes this stand out from 99% of fluff courses online.",
-    "rating": 10
-  },
-  {
-    "name": "Loki Laufeyson",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/57.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-04 01:44:39",
-    "review": "What a joke. The instructor doesn't even understand overfitting properly and gives terrible advice. Pure crap.",
-    "rating": 1
-  },
-  {
-    "name": "Kate Bishop",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/58.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-06 12:52:17",
-    "review": "Super engaging! Finished the entire course in two weeks and already built my first custom chatbot with memory.",
-    "rating": 9
-  },
-  {
-    "name": "Clint Barton",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/59.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-07 17:05:43",
-    "review": "Straightforward and no-nonsense. Tells you what works, what doesn't, and how to avoid common training pitfalls.",
-    "rating": 8
-  },
-  {
-    "name": "Yelena Belova",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/60.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-09 20:30:11",
-    "review": "Ridiculously overpriced for such shallow content. You're basically paying for a glorified slideshow. Don't buy this shit.",
-    "rating": 2
-  },
-  {
-    "name": "Matt Murdock",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/61.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-10 14:15:29",
-    "review": "The audio descriptions and clean code comments made it very accessible. Great attention to detail throughout.",
-    "rating": 9
-  },
-  {
-    "name": "Jessica Jones",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/62.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-12 23:40:55",
-    "review": "Cut the bullshit and update your notebooks! Half the Hugging Face arguments are deprecated and throw errors.",
-    "rating": 3
-  },
-  {
-    "name": "Luke Cage",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/63.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-13 09:50:18",
-    "review": "Rock solid foundation in PyTorch tensors, autograd, and custom datasets. Built a strong mental model.",
-    "rating": 8
-  },
-  {
-    "name": "Claire Temple",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/64.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-15 16:12:40",
-    "review": "Used the techniques from the medical image segmentation module in my research lab. Worked like a charm.",
-    "rating": 10
-  },
-  {
-    "name": "Frank Castle",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/65.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-16 04:20:00",
-    "review": "Absolute trash. Waste of time. Whoever made this should be ashamed of charging money for it.",
-    "rating": 1
-  },
-  {
-    "name": "Karen Page",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/66.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-18 11:45:32",
-    "review": "Very clear explanations of NLP pipelines, from basic TF-IDF to modern contextual embeddings.",
-    "rating": 8
-  },
-  {
-    "name": "Foggy Nelson",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/67.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-19 15:28:14",
-    "review": "A bit heavy on the math in the middle modules, had to skip a few proofs, but the coding parts are super fun.",
-    "rating": 7
-  },
-  {
-    "name": "Elektra Natchios",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/68.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-20 22:10:49",
-    "review": "Sharp, fast-paced, and straight to the point. Zero wasted time on trivial Python basics.",
-    "rating": 9
-  },
-  {
-    "name": "Wilson Fisk",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/69.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-21 18:55:03",
-    "review": "I expected enterprise-grade architecture patterns, not amateur scripts running on Google Colab. Disappointing.",
-    "rating": 4
-  },
-  {
-    "name": "Vanessa Marianna",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/70.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-22 13:37:26",
-    "review": "Loved the generative art and image-to-image workflow section. Very inspiring and technically sound.",
-    "rating": 9
-  },
-  {
-    "name": "Dexter Morgan",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/71.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-23 02:48:19",
-    "review": "Methodical, clean, and precise. The data anomaly detection project was exceptionally well crafted.",
-    "rating": 10
-  },
-  {
-    "name": "Debra Morgan",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/72.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-24 19:03:51",
-    "review": "What the hell is wrong with the setup instructions? Spent 4 hours fixing CUDA version mismatches before writing a single line of code. Bullshit.",
-    "rating": 2
-  },
-  {
-    "name": "Angel Batista",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/73.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-25 10:21:38",
-    "review": "Warm, encouraging teaching style. Made deep learning feel approachable instead of intimidating.",
-    "rating": 8
-  },
-  {
-    "name": "Maria LaGuerta",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/74.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-25 16:44:12",
-    "review": "Good high-level overview, though the final project grading rubric is vague.",
-    "rating": 7
-  },
-  {
-    "name": "James Doakes",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/75.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-26 21:15:07",
-    "review": "Surprise, motherf***er, half the API keys in your demo repo are hardcoded and revoked! Amateur hour garbage.",
-    "rating": 1
-  },
-  {
-    "name": "Rita Bennett",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/76.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-26 14:30:45",
-    "review": "Very patient explanations. As a data analyst transitioning into AI, this bridged the exact gap I needed.",
-    "rating": 9
-  },
-  {
-    "name": "Vince Masuka",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/77.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-27 11:08:22",
-    "review": "Nerdy, detailed, and packed with cool tricks for speeding up inference. Totally worth it.",
-    "rating": 9
-  },
-  {
-    "name": "Hannah McKay",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/78.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-27 17:52:39",
-    "review": "The time-series forecasting module with Transformers was surprisingly effective on my financial datasets.",
-    "rating": 8
-  },
-  {
-    "name": "Joey Quinn",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/79.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-28 09:14:56",
-    "review": "Sloppy editing. You can hear the guy coughing and clicking his mouse loudly every five seconds. Annoying as hell.",
-    "rating": 3
-  },
-  {
-    "name": "Lumen Pierce",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/80.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-28 20:41:13",
-    "review": "Helped me rebuild my confidence in coding. The step-by-step debugging sessions were super valuable.",
-    "rating": 9
-  },
-  {
-    "name": "Walter White",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/81.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-29 12:05:30",
-    "review": "99.1% pure quality. The mathematical precision in the gradient boosting and neural net sections is unmatched.",
-    "rating": 10
-  },
-  {
-    "name": "Skyler White",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/82.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-29 15:19:48",
-    "review": "Well organized, transparent about GPU compute costs, and realistic about what AI can and cannot do.",
-    "rating": 8
-  },
-  {
-    "name": "Jesse Pinkman",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/83.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-29 23:33:11",
-    "review": "Yo, science! Built my own voice cloning model on day four, bitch! Best freaking course ever!",
-    "rating": 10
-  },
-  {
-    "name": "Hank Schrader",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/84.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-30 08:47:25",
-    "review": "Look, I'm not a math genius, but this guy breaks it down so anyone willing to put in the work can get it.",
-    "rating": 8
-  },
-  {
-    "name": "Marie Schrader",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/85.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-11-30 14:10:02",
-    "review": "Terrible customer experience and awful pacing. Completely lost after the second video. Total rip-off.",
-    "rating": 2
-  },
-  {
-    "name": "Saul Goodman",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/86.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-11-30 19:55:44",
-    "review": "If you need to talk your way into a senior AI role by actually knowing how RAG and agents work, better take this course!",
-    "rating": 9
-  },
-  {
-    "name": "Kim Wexler",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/87.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-12-01 07:30:19",
-    "review": "Diligent, thorough, and intellectually honest. Every single claim in the syllabus is delivered upon.",
-    "rating": 10
-  },
-  {
-    "name": "Mike Ehrmantraut",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/88.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-12-01 11:22:37",
-    "review": "No half measures. Teaches you how to properly test, validate, and monitor models in production.",
-    "rating": 9
-  },
-  {
-    "name": "Gustavo Fring",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/89.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-12-01 16:04:51",
-    "review": "Acceptable, though the lack of rigorous enterprise security practices around LLM prompt injection is a glaring oversight.",
-    "rating": 6
-  },
-  {
-    "name": "Nacho Varga",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/90.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-12-01 21:48:15",
-    "review": "Got me out of a dead-end QA job and into an ML ops team. Forever grateful for the practical Docker and CI/CD labs.",
-    "rating": 9
-  },
-  {
-    "name": "Lalo Salamanca",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/91.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-12-02 01:12:08",
-    "review": "Haha, what a complete scam! You call this deep learning? It's just basic scikit-learn wrappers. Pathetic.",
-    "rating": 1
-  },
-  {
-    "name": "Howard Hamlin",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/92.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-12-02 09:35:42",
-    "review": "Polished presentation and well-curated reading lists. A very respectable introduction to modern artificial intelligence.",
-    "rating": 8
-  },
-  {
-    "name": "Chuck McGill",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/93.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-12-02 12:18:59",
-    "review": "This is chicanery! Using pre-trained APIs is not real machine learning! Stop calling yourselves engineers!",
-    "rating": 2
-  },
-  {
-    "name": "Erin Brill",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/94.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-12-02 14:50:23",
-    "review": "Followed every single step to the letter and got 98% accuracy on the final benchmark. Very clear instructions.",
-    "rating": 9
-  },
-  {
-    "name": "Betsy Kettleman",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/95.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-12-02 16:11:30",
-    "review": "Total rip-off! They refused to give me a certificate after I skipped half the assignments. Ridiculous!",
-    "rating": 1
-  },
-  {
-    "name": "Craig Kettleman",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/96.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-12-02 16:15:12",
-    "review": "I agree with my wife, this course is way too hard and the math is unfair. Terrible experience.",
-    "rating": 2
-  },
-  {
-    "name": "Huell Babineaux",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/97.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-12-02 17:40:05",
-    "review": "Reasonably happy with it. Got my models running, didn't crash my GPU. Good enough.",
-    "rating": 8
-  },
-  {
-    "name": "Patrick Kuby",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/98.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-12-02 18:05:49",
-    "review": "Solid tricks for scraping and cleaning messy text data before feeding it into tokenizers.",
-    "rating": 8
-  },
-  {
-    "name": "Francesca Liddy",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/women/99.jpg",
-    "gender": "Female",
-    "purchase_date": "2026-12-02 18:55:14",
-    "review": "The automated grading system glitched twice and lost my progress. Frustrating as hell, fix your damn platform.",
-    "rating": 3
-  },
-  {
-    "name": "Gene Takavic",
-    "profile": "https://dummyapi.mustafayatagan.com/static/avatars/men/100.jpg",
-    "gender": "Male",
-    "purchase_date": "2026-12-02 19:20:33",
-    "review": "Quietly watched the whole thing over a rainy weekend. Very informative and well worth the investment.",
-    "rating": 9
-  }
+    {
+        "id": 1,
+        "name": "James Walker",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Wireless Headphones",
+        "rating": 2,
+        "comment": "My Sony WH-1000XM5 headphones arrived in New York, NY via UPS today, and opening the parcel turned into an immediate frustration. The outer carton was completely crushed during transit and the left earcup hinge arrived snapped in half. I could not even test the noise cancellation before taking photos to submit a return claim. Shipping expensive audio gear without proper internal cushioning is unacceptable, and I expect a full refund promptly.",
+        "avatar": "/static/avatars/men/1.jpg",
+        "product_image": "/static/products/headphones_broken.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Emily Parker",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Keyboard",
+        "rating": 9,
+        "comment": "Ordered the Logitech MX Mechanical keyboard for my software engineering setup in Austin, TX, and it exceeded all my expectations. The tactile switch feedback and smart backlighting feel effortless even during late-night coding sessions. Switching seamlessly between my workstation and laptop over Bluetooth takes less than a second. FedEx delivered it in 24 hours without a scratch, highly recommended.",
+        "avatar": "/static/avatars/women/1.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Michael Carter",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Running Shoes",
+        "rating": 8,
+        "comment": "Purchased the Nike Air Max 270 running shoes for daily walks around Seattle, WA, and the fit is spot on right out of the box. The air heel unit absorbs impact effortlessly on concrete sidewalks and the breathable mesh keeps my feet cool. Amazon Logistics delivered the package with the factory security seal intact. Great value and comfort for everyday wear.",
+        "avatar": "/static/avatars/men/2.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Sarah Collins",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Breville Barista Espresso Machine",
+        "rating": 2,
+        "comment": "Bought the Breville Barista espresso machine as an anniversary gift for my parents in Chicago, IL, and it started leaking water on the very first brew. Inspecting the water reservoir revealed a deep hairline crack along the base, and it tripped the kitchen circuit breaker immediately. DHL Express delivered an undamaged outer box, meaning a defective unit left the warehouse. Please approve my return and refund quickly.",
+        "avatar": "/static/avatars/women/2.jpg",
+        "product_image": "/static/products/coffeemaker_broken.jpg"
+    },
+    {
+        "id": 5,
+        "name": "David Miller",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Stanley Classic Vacuum Bottle 1.4QT",
+        "rating": 10,
+        "comment": "Tested this Stanley Classic vacuum bottle during a winter camping trip near Denver, CO, and it kept boiling water piping hot for over 24 hours. The stainless steel body is built like a tank and the leakproof lid never spills a drop inside my backpack. USPS Priority delivered it right on time and I registered the lifetime warranty immediately. Essential gear for cold climates and outdoor adventures.",
+        "avatar": "/static/avatars/men/3.jpg",
+        "product_image": "/static/products/thermos_good.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Jessica Morgan",
+        "gender": "female",
+        "category": "books",
+        "product_name": "Dune Saga Deluxe Box Set",
+        "rating": 9,
+        "comment": "Ordered the Dune Saga deluxe box set for my personal library in Boston, MA, and it arrived wrapped in thick bubble padding without a single dented corner. The cover artwork, binding quality, and paper texture elevate the reading experience tremendously with zero ink smudging. Royal Mail delivered the parcel a day early. A must-have collector edition for science fiction fans.",
+        "avatar": "/static/avatars/women/3.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Robert Hayes",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Gaming Monitor",
+        "rating": 1,
+        "comment": "My Samsung Odyssey G5 monitor delivered to San Diego, CA arrived with dead pixels and a deep spiderweb crack in the upper right corner, displaying no image at all. I recorded the unboxing on video and filed a damage report with the FedEx courier on the spot. Shipping a fragile curved panel without extra corner foam is pure negligence. I demand an immediate replacement.",
+        "avatar": "/static/avatars/men/4.jpg",
+        "product_image": "/static/products/monitor_good.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Ashley Turner",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Speaker",
+        "rating": 3,
+        "comment": "Bought the Anker Soundcore speaker for beach trips in Miami, FL, but the USB-C charging port arrived pushed inside the housing so it refuses to charge. I could not even evaluate the audio quality because the battery came completely drained out of the box. UPS delivered an intact outer box, pointing to a factory assembly defect. I have generated my return label and await a prompt refund.",
+        "avatar": "/static/avatars/women/4.jpg",
+        "product_image": "/static/products/speaker_broken.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Daniel Brooks",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "The North Face Waterproof Jacket",
+        "rating": 10,
+        "comment": "Put The North Face waterproof jacket through heavy rain and coastal winds in Portland, OR, and not a single drop of moisture got through. The inner fleece lining locks in warmth effortlessly while the seam-sealed zippers feel remarkably durable. Canada Post delivery was fast and the Large size fits true to the chart. A lifetime investment for serious hikers.",
+        "avatar": "/static/avatars/men/5.jpg",
+        "product_image": "/static/products/jacket_good.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Amanda Phillips",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Philips Azur Steam Iron",
+        "rating": 9,
+        "comment": "Purchased the Philips Azur steam iron for our household in Atlanta, GA, and its powerful steam boost cut our ironing time in half. Even heavy linen shirts smooth out in a single pass and the soleplate glides effortlessly across delicate fabrics. Amazon Logistics delivered it within 24 hours in pristine condition. Highly recommended for anyone seeking a reliable iron.",
+        "avatar": "/static/avatars/women/5.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Matthew Reed",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Adidas Originals Classic Backpack",
+        "rating": 2,
+        "comment": "Ordered the Adidas Originals backpack to carry my laptop across campus in Toronto, ON, and the main zipper snapped off on the very first day. There is also visible fraying along the bottom seam and the fabric feels much thinner than advertised. DPD already delayed delivery by three days, making a defective item even more frustrating. I want a courier pickup and full refund.",
+        "avatar": "/static/avatars/men/6.jpg",
+        "product_image": "/static/products/backpack_torn.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Rachel Evans",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Wireless Headphones",
+        "rating": 10,
+        "comment": "Bought the Sony WH-1000XM5 headphones for frequent flights out of London, UK, and the active noise cancellation is genuinely astonishing. Cabin engine roar disappears almost completely and battery life easily lasts an entire week of commuting. DHL Express delivered them swiftly complete with the original carrying case. Phenomenal soundstage for both music production and daily listening.",
+        "avatar": "/static/avatars/women/6.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 13,
+        "name": "Christopher Ross",
+        "gender": "male",
+        "category": "books",
+        "product_name": "Dune Saga Deluxe Box Set",
+        "rating": 8,
+        "comment": "Received the Dune Saga box set at my apartment in Vancouver, BC inside a sturdy reinforced carton with zero shelf wear. The spine bindings and page edges feel durable enough to last decades in a home collection. UPS brought the package right to my door without issue. Slightly pricey, yet the collector presentation makes it completely worthwhile.",
+        "avatar": "/static/avatars/men/7.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 14,
+        "name": "Lauren Edwards",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Running Shoes",
+        "rating": 9,
+        "comment": "Picked up the Nike Air Max 270 running shoes for morning jogs in Manchester, UK, and they feel remarkably lightweight and responsive. The colorway matches the product photos accurately and the sizing runs true to length. Royal Mail delivered them in two days flat. Stylish and supportive sneakers for everyday training.",
+        "avatar": "/static/avatars/women/7.jpg",
+        "product_image": "/static/products/sneakers_torn.jpg"
+    },
+    {
+        "id": 15,
+        "name": "Andrew Bennett",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Keyboard",
+        "rating": 10,
+        "comment": "Using the Logitech MX Mechanical keyboard at my home office in New York, NY, and the brushed aluminum top plate keeps it rock-solid on the desk. The tactile brown switches strike an ideal balance between acoustic feedback and quiet office manners. FedEx delivered the box completely intact right on schedule. Essential hardware for developers and writers.",
+        "avatar": "/static/avatars/men/8.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 16,
+        "name": "Megan Stewart",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Breville Barista Espresso Machine",
+        "rating": 9,
+        "comment": "Added the Breville Barista espresso machine to our kitchen in Austin, TX, and it pulls rich, velvety shots with café-quality crema every morning. The integrated conical burr grinder and steam wand make lattes effortless when hosting guests. Amazon Logistics delivered it in one day and cleanup is straightforward. Easily my favorite kitchen upgrade this year.",
+        "avatar": "/static/avatars/women/8.jpg",
+        "product_image": "/static/products/coffeemaker_good.jpg"
+    },
+    {
+        "id": 17,
+        "name": "Joshua Ward",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Stanley Classic Vacuum Bottle 1.4QT",
+        "rating": 2,
+        "comment": "My Stanley Classic vacuum bottle arrived in Seattle, WA with a deep dent along the side wall and a cracked stopper lid. Pouring hot coffee inside caused the outer steel shell to heat up immediately, proving the vacuum insulation is compromised. USPS Priority shipped it in a thin mailer without bubble wrap. I expect an urgent replacement with an undamaged unit.",
+        "avatar": "/static/avatars/men/9.jpg",
+        "product_image": "/static/products/thermos_dented.jpg"
+    },
+    {
+        "id": 18,
+        "name": "Hannah Morris",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Gaming Monitor",
+        "rating": 9,
+        "comment": "Set up the Samsung Odyssey G5 curved monitor on my workstation in Chicago, IL, and the 165Hz refresh rate makes motion look silky smooth. Color accuracy and deep contrast exceeded my expectations for both video editing and late-night gaming. UPS delivery was prompt and the included DisplayPort cable worked flawlessly. Best monitor value in this price tier.",
+        "avatar": "/static/avatars/women/9.jpg",
+        "product_image": "/static/products/monitor_good.jpg"
+    },
+    {
+        "id": 19,
+        "name": "Ryan Cooper",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Speaker",
+        "rating": 8,
+        "comment": "Bought the Anker Soundcore speaker for my studio apartment in Boston, MA, and it delivers surprisingly punchy bass for such a compact footprint. Customizing the EQ curve through the companion mobile app is a huge bonus. DHL Express delivered it in two days with zero issues. Battery endurance easily hits the advertised 20-hour mark.",
+        "avatar": "/static/avatars/men/10.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 20,
+        "name": "Olivia Rogers",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Adidas Originals Classic Backpack",
+        "rating": 9,
+        "comment": "Carrying the Adidas Originals backpack for weekend city trips around San Diego, CA, and the padded shoulder straps stay comfortable all day long. Multiple compartments organize my tablet, water bottle, and accessories neatly. FedEx brought it to my doorstep the very next day. Stain-resistant fabric and sturdy stitching throughout.",
+        "avatar": "/static/avatars/women/10.jpg",
+        "product_image": "/static/products/backpack_good.jpg"
+    },
+    {
+        "id": 21,
+        "name": "Nathan Bailey",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Philips Azur Steam Iron",
+        "rating": 2,
+        "comment": "The Philips Azur steam iron delivered to Denver, CO leaks water steadily from the soleplate and the steam trigger sticks jammed down. Opening the box revealed brownish scorch marks on the metal plate as if a used return was reshipped. UPS brought this defective appliance, and I refuse to keep it. Starting the return process for a full refund.",
+        "avatar": "/static/avatars/men/11.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 22,
+        "name": "Sophia Murphy",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "The North Face Waterproof Jacket",
+        "rating": 8,
+        "comment": "Wearing The North Face jacket during chilly mornings in Portland, OR, and it blocks wind completely without trapping sweat inside. Deep zippered pockets keep my phone and wallet secure on steep trails. Amazon Logistics shipping was fast and reliable. Only minor gripe is slightly stiff hood drawcords, otherwise stellar quality.",
+        "avatar": "/static/avatars/women/11.jpg",
+        "product_image": "/static/products/jacket_good.jpg"
+    },
+    {
+        "id": 23,
+        "name": "Samuel Price",
+        "gender": "male",
+        "category": "books",
+        "product_name": "Dune Saga Deluxe Box Set",
+        "rating": 2,
+        "comment": "My Dune Saga box set arrived in Atlanta, GA with the slipcase torn open and the spines of the first two volumes badly crushed. It was shipped inside an unpadded plastic mailer with zero corner protection. USPS Priority already arrived late, leaving me stuck dealing with damaged collector books. Requesting an immediate undamaged exchange.",
+        "avatar": "/static/avatars/men/12.jpg",
+        "product_image": "/static/products/book_damaged.jpg"
+    },
+    {
+        "id": 24,
+        "name": "Chloe Rivera",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Wireless Headphones",
+        "rating": 9,
+        "comment": "Using the Sony WH-1000XM5 headphones for remote video calls and music in Miami, FL, and the call clarity is crystal clear even near busy streets. Plush ear cushions never clamp painfully even after six hours of continuous wear. FedEx delivered them smoothly right on time. Worth every dollar for premium comfort and sound.",
+        "avatar": "/static/avatars/women/12.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 25,
+        "name": "Ethan Foster",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Running Shoes",
+        "rating": 1,
+        "comment": "Ordered the Nike Air Max 270 sneakers for delivery to Toronto, ON, and the left heel air bubble deflated completely on day two. Excess glue stains cover the midsole seam and stitching is already unraveling. Canada Post delivered a box that made me question authenticity. Submitted a return claim and expect a full refund.",
+        "avatar": "/static/avatars/men/13.jpg",
+        "product_image": "/static/products/sneakers_torn.jpg"
+    },
+    {
+        "id": 26,
+        "name": "Grace Kelly",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Stanley Classic Vacuum Bottle 1.4QT",
+        "rating": 10,
+        "comment": "During humid summer hikes around London, UK, this Stanley vacuum bottle kept ice cubes frozen solid until the next afternoon. The heavy-duty folding handle makes pouring effortless for the whole family during picnics. Royal Mail delivered it in 24 hours without a blemish. Proven durability built to last decades.",
+        "avatar": "/static/avatars/women/13.jpg",
+        "product_image": "/static/products/thermos_good.jpg"
+    },
+    {
+        "id": 27,
+        "name": "Lucas Howard",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Keyboard",
+        "rating": 3,
+        "comment": "My Logitech MX Mechanical keyboard delivered to Vancouver, BC has a sticking spacebar and several dead LEDs across the function row. The factory seal looked tampered with and the Logi Bolt USB receiver was missing from the box. DPD delivered this faulty unit, which I am returning immediately. Selling open-box defects as new is unacceptable.",
+        "avatar": "/static/avatars/men/14.jpg",
+        "product_image": "/static/products/keyboard_broken.jpg"
+    },
+    {
+        "id": 28,
+        "name": "Victoria Cox",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Breville Barista Espresso Machine",
+        "rating": 9,
+        "comment": "Our office team in Manchester, UK brews at least a dozen espressos daily on the Breville Barista machine without a single hiccup. Precise PID temperature control and auto-purge features keep every shot consistent and safe. DHL Express delivered it swiftly with every accessory included. Sleek, dependable, and intuitive to operate.",
+        "avatar": "/static/avatars/women/14.jpg",
+        "product_image": "/static/products/coffeemaker_broken.jpg"
+    },
+    {
+        "id": 29,
+        "name": "Benjamin Gray",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Gaming Monitor",
+        "rating": 8,
+        "comment": "Upgraded my gaming rig in New York, NY with the Samsung Odyssey G5 monitor, and the 1000R curve wraps my peripheral vision naturally. HDR support and 1ms response time make fast-paced shooters feel remarkably crisp. UPS handled the package carefully. Aside from lacking a height-adjustable stand, it performs brilliantly.",
+        "avatar": "/static/avatars/men/15.jpg",
+        "product_image": "/static/products/monitor_good.jpg"
+    },
+    {
+        "id": 30,
+        "name": "Natalie Richardson",
+        "gender": "female",
+        "category": "books",
+        "product_name": "Dune Saga Deluxe Box Set",
+        "rating": 10,
+        "comment": "Bought the Dune Saga deluxe box set as a birthday present for my brother in Austin, TX, and it arrived with razor-sharp corners. Typography is clean and readable, while the slipcase artwork looks stunning on a bookshelf. FedEx delivered it right on schedule. Grateful to the seller for protective packaging.",
+        "avatar": "/static/avatars/women/15.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 31,
+        "name": "James Walker",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Speaker",
+        "rating": 9,
+        "comment": "Using the Anker Soundcore speaker on our patio in Seattle, WA, and its IPX7 waterproof shell handles sudden drizzles effortlessly. Audio stays distortion-free even at maximum volume and Bluetooth pairing is instantaneous. Amazon Logistics brought it the next day. Easily my top recommendation for portable speakers.",
+        "avatar": "/static/avatars/men/16.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 32,
+        "name": "Emily Parker",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "The North Face Waterproof Jacket",
+        "rating": 2,
+        "comment": "My North Face jacket arrived in Chicago, IL with the right sleeve seam split wide open and a front zipper that jams halfway up. Despite having retail tags attached, there are oily stains across the chest fabric. USPS Priority delivered the parcel, and I photographed the defects right away for a return. Expecting a prompt refund.",
+        "avatar": "/static/avatars/women/16.jpg",
+        "product_image": "/static/products/jacket_torn.jpg"
+    },
+    {
+        "id": 33,
+        "name": "Michael Carter",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Philips Azur Steam Iron",
+        "rating": 10,
+        "comment": "Replaced our broken iron in Boston, MA with the Philips Azur, and its continuous steam output is genuinely impressive. The built-in Quick Calc Release collector ensures mineral buildup will not clog the vents over time. UPS delivered it the following afternoon. Smooths stubborn creases like a commercial steamer.",
+        "avatar": "/static/avatars/men/17.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 34,
+        "name": "Sarah Collins",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Adidas Originals Classic Backpack",
+        "rating": 8,
+        "comment": "Using the Adidas Originals backpack for gym sessions in San Diego, CA, and it feels super lightweight yet sturdy. Side mesh pockets hold large insulated bottles securely while the back panel breathes well. DHL Express delivery was quick and hassle-free. Clean, minimalist everyday carry.",
+        "avatar": "/static/avatars/women/17.jpg",
+        "product_image": "/static/products/backpack_good.jpg"
+    },
+    {
+        "id": 35,
+        "name": "David Miller",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Wireless Headphones",
+        "rating": 1,
+        "comment": "The Sony WH-1000XM5 headphones delivered to Denver, CO emit constant static crackling from the right driver and the touch sensor is completely dead. The USB charging cable was missing and the case zipper arrived broken. FedEx delivered an undamaged outer carton, so defective stock was packed. Returning for a full refund immediately.",
+        "avatar": "/static/avatars/men/18.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 36,
+        "name": "Jessica Morgan",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Running Shoes",
+        "rating": 9,
+        "comment": "Wearing the Nike Air Max 270 sneakers for both work shifts and evening walks in Portland, OR, and they truly feel like walking on clouds. The white midsole wipes clean easily and the lacing system locks my heel securely. Amazon Logistics delivered them smoothly. Every wardrobe needs a pair this comfortable.",
+        "avatar": "/static/avatars/women/18.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 37,
+        "name": "Robert Hayes",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Stanley Classic Vacuum Bottle 1.4QT",
+        "rating": 9,
+        "comment": "Brewing pour-over coffee in Atlanta, GA at dawn and pouring it piping hot at dusk thanks to this legendary Stanley bottle. Its powder-coated steel exterior resists scratches and the insulated lid doubles as a sturdy mug. UPS delivered it in a well-padded box. Unmatched companion for road trips and camping.",
+        "avatar": "/static/avatars/men/19.jpg",
+        "product_image": "/static/products/thermos_good.jpg"
+    },
+    {
+        "id": 38,
+        "name": "Ashley Turner",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Keyboard",
+        "rating": 8,
+        "comment": "Using the Logitech MX Mechanical keyboard in my study in Miami, FL, and the proximity sensor lights up the keys the instant my hands hover over them. A single USB-C charge lasts nearly two weeks even with backlighting enabled. USPS Priority shipping was fast. Ideal choice for a clutter-free wireless desk.",
+        "avatar": "/static/avatars/women/19.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 39,
+        "name": "Daniel Brooks",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Breville Barista Espresso Machine",
+        "rating": 2,
+        "comment": "Ordered the Breville Barista espresso machine for my kitchen in Toronto, ON, and the pump fails to build pressure, leaving shots watery and lukewarm. Scratches on the drip tray suggest this unit was previously used. Canada Post delivered it, and I packed it back up after two failed attempts. Awaiting prompt refund processing.",
+        "avatar": "/static/avatars/men/20.jpg",
+        "product_image": "/static/products/coffeemaker_broken.jpg"
+    },
+    {
+        "id": 40,
+        "name": "Amanda Phillips",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Gaming Monitor",
+        "rating": 10,
+        "comment": "Installed the Samsung Odyssey G5 monitor in my design studio in London, UK, and the wide QHD workspace lets me arrange multiple timelines effortlessly. Eye Saver mode prevents strain during late-night editing marathons. Royal Mail delivered it with zero dead pixels and intact packaging. Fantastic display overall.",
+        "avatar": "/static/avatars/women/20.jpg",
+        "product_image": "/static/products/monitor_good.jpg"
+    },
+    {
+        "id": 41,
+        "name": "Matthew Reed",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Speaker",
+        "rating": 2,
+        "comment": "My Anker Soundcore speaker delivered to Vancouver, BC arrived with a dented front grille and a jammed volume-up button. Bluetooth audio stutters constantly and drops out whenever I walk six feet away. DPD handled the parcel roughly in transit. Initiated a return claim due to hardware defects.",
+        "avatar": "/static/avatars/men/1.jpg",
+        "product_image": "/static/products/speaker_broken.jpg"
+    },
+    {
+        "id": 42,
+        "name": "Rachel Evans",
+        "gender": "female",
+        "category": "books",
+        "product_name": "Dune Saga Deluxe Box Set",
+        "rating": 9,
+        "comment": "Spotted the Dune Saga box set on sale and ordered it immediately for my home in Manchester, UK. Cover illustrations are vivid and the font spacing is effortless on the eyes. DHL Express delivered it cleanly in two days. Highly recommended for anyone building a sci-fi classics shelf.",
+        "avatar": "/static/avatars/women/1.jpg",
+        "product_image": "/static/products/book_damaged.jpg"
+    },
+    {
+        "id": 43,
+        "name": "Christopher Ross",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "The North Face Waterproof Jacket",
+        "rating": 9,
+        "comment": "Bought The North Face jacket for sub-zero winters in New York, NY, and it delivers remarkable warmth without feeling bulky. Sleet and freezing rain bead right off the outer shell. FedEx delivered it right on time. Anyone shopping for a dependable winter shell can buy with confidence.",
+        "avatar": "/static/avatars/men/2.jpg",
+        "product_image": "/static/products/jacket_good.jpg"
+    },
+    {
+        "id": 44,
+        "name": "Lauren Edwards",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Philips Azur Steam Iron",
+        "rating": 8,
+        "comment": "Cut our weekly laundry routine in half at our home in Austin, TX with the Philips Azur steam iron. Auto shut-off brings peace of mind when distracted and the large water tank finishes an entire basket per fill. UPS delivered it smoothly. Slightly heavy in hand, yet the steam power makes up for it.",
+        "avatar": "/static/avatars/women/2.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 45,
+        "name": "Andrew Bennett",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Adidas Originals Classic Backpack",
+        "rating": 3,
+        "comment": "The Adidas Originals backpack delivered to Seattle, WA arrived with a ripped interior lining and a strap buckle that snapped on the first tug. Materials feel noticeably flimsier and smaller than shown in the listing photos. Amazon Logistics delivered it, and I repacked it unused. Waiting for my refund to clear.",
+        "avatar": "/static/avatars/men/3.jpg",
+        "product_image": "/static/products/backpack_torn.jpg"
+    },
+    {
+        "id": 46,
+        "name": "Megan Stewart",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Wireless Headphones",
+        "rating": 10,
+        "comment": "Bought the Sony WH-1000XM5 headphones to stay focused inside a noisy open office in Chicago, IL, and background chatter vanishes instantly. Multipoint Bluetooth switches smoothly between my laptop playlist and incoming phone calls. USPS Priority arrived in 24 hours. Unbeatable comfort and audio fidelity.",
+        "avatar": "/static/avatars/women/3.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 47,
+        "name": "Joshua Ward",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Running Shoes",
+        "rating": 8,
+        "comment": "Everyday casual sneakers in Boston, MA that look sharp and never pinch my toes. The elevated heel geometry supports posture and cushions hard pavement during long walks. FedEx courier delivered the box on schedule. Order your standard shoe size for an exact fit.",
+        "avatar": "/static/avatars/men/4.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 48,
+        "name": "Hannah Morris",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Stanley Classic Vacuum Bottle 1.4QT",
+        "rating": 9,
+        "comment": "Using our Stanley vacuum bottle for beach camping near San Diego, CA, and iced drinks stay frosty for two full days. Food-grade stainless steel leaves zero metallic aftertaste and rinses clean easily. UPS delivered it without a single dent. Buy once and use for life.",
+        "avatar": "/static/avatars/women/4.jpg",
+        "product_image": "/static/products/thermos_good.jpg"
+    },
+    {
+        "id": 49,
+        "name": "Ryan Cooper",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Keyboard",
+        "rating": 2,
+        "comment": "Ordered the Logitech MX Mechanical keyboard for my office in Denver, CO, and the aluminum corner arrived bent with a frayed USB-C cable. Several keys stick down and Bluetooth drops repeatedly. DHL Express brought a crushed shipping carton, so I filed a damage claim. Requesting urgent replacement or refund.",
+        "avatar": "/static/avatars/men/5.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 50,
+        "name": "Olivia Rogers",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Breville Barista Espresso Machine",
+        "rating": 10,
+        "comment": "Bought the Breville Barista espresso machine for our new home in Portland, OR, and it performs like a dream every morning. Pressure gauge feedback and rapid heat-up coil make dialing in fresh beans effortless. Amazon Logistics delivered it securely packaged. Elegant stainless finish and café-caliber espresso.",
+        "avatar": "/static/avatars/women/5.jpg",
+        "product_image": "/static/products/coffeemaker_good.jpg"
+    },
+    {
+        "id": 51,
+        "name": "Nathan Bailey",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Gaming Monitor",
+        "rating": 1,
+        "comment": "My Samsung Odyssey G5 monitor delivered to Atlanta, GA arrived with a cracked LCD panel right down the center, leaving half the screen pitch black. Internal Styrofoam blocks were snapped in half from heavy impact during shipping. Reported the damage to UPS and opened a return ticket. Need this resolved immediately.",
+        "avatar": "/static/avatars/men/6.jpg",
+        "product_image": "/static/products/monitor_broken.jpg"
+    },
+    {
+        "id": 52,
+        "name": "Sophia Murphy",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Speaker",
+        "rating": 9,
+        "comment": "Taking the Anker Soundcore speaker on weekend picnics around Miami, FL, and it projects remarkably clear audio outdoors. LED battery indicators and ruggedized rubber bumpers make it ideal for travel. FedEx delivered it the next morning. Punches way above its price tag.",
+        "avatar": "/static/avatars/women/6.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 53,
+        "name": "Samuel Price",
+        "gender": "male",
+        "category": "books",
+        "product_name": "Dune Saga Deluxe Box Set",
+        "rating": 8,
+        "comment": "Added the Dune Saga box set to my library in Toronto, ON, and the print production quality is top-notch. Heavy slipcase keeps dust off the covers and the bindings feel sturdy. Canada Post delivered the box without crushing any edges. Best edition for rereading the entire series.",
+        "avatar": "/static/avatars/men/7.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 54,
+        "name": "Chloe Rivera",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "The North Face Waterproof Jacket",
+        "rating": 10,
+        "comment": "Took The North Face jacket on mountain trails outside Vancouver, BC, and its windproof membrane exceeded every expectation. Underarm pit zips vent excess heat quickly during steep climbs. DPD delivered it rapidly with authentic tags intact. Truly an heirloom-grade outdoor shell.",
+        "avatar": "/static/avatars/women/7.jpg",
+        "product_image": "/static/products/jacket_good.jpg"
+    },
+    {
+        "id": 55,
+        "name": "Ethan Foster",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Philips Azur Steam Iron",
+        "rating": 2,
+        "comment": "My Philips Azur steam iron arrived in London, UK with a broken rear water fill door and spits rusty brown water onto fabrics. The retail box looked resealed with clear packing tape. Royal Mail delivered this faulty item, which is completely unusable. Demanding a full refund promptly.",
+        "avatar": "/static/avatars/men/8.jpg",
+        "product_image": "/static/products/iron_broken.jpg"
+    },
+    {
+        "id": 56,
+        "name": "Grace Kelly",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Adidas Originals Classic Backpack",
+        "rating": 9,
+        "comment": "Using the Adidas Originals backpack for university lectures in Manchester, UK, and it holds my textbooks and tablet effortlessly. Heavy-duty zippers and reinforced stitching handle daily abuse with ease. DHL Express brought it in two days flat. Great silhouette and color.",
+        "avatar": "/static/avatars/women/8.jpg",
+        "product_image": "/static/products/backpack_torn.jpg"
+    },
+    {
+        "id": 57,
+        "name": "Lucas Howard",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Wireless Headphones",
+        "rating": 9,
+        "comment": "Using the Sony WH-1000XM5 headphones in my home studio in New York, NY for casual reference checks and travel, and audio detail is crystal clear. Quick-charge gives hours of playback from just three minutes plugged in. UPS delivered them undamaged. Easily among the finest wireless cans available.",
+        "avatar": "/static/avatars/men/9.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 58,
+        "name": "Victoria Cox",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Running Shoes",
+        "rating": 8,
+        "comment": "Working long retail shifts on my feet in Austin, TX, and the Nike Air Max 270 sneakers noticeably reduced end-of-day foot fatigue. Breathable upper mesh keeps air circulating and outsole traction grips wet tile reliably. Amazon Logistics delivered them next day. Super comfortable everyday shoe.",
+        "avatar": "/static/avatars/women/9.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 59,
+        "name": "Benjamin Gray",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Stanley Classic Vacuum Bottle 1.4QT",
+        "rating": 3,
+        "comment": "Ordered the Stanley vacuum bottle for delivery to Seattle, WA, and the bottom base arrived dented so it wobbles on flat tables. Furthermore, the silicone gasket inside the stopper is torn, causing leaks when tilted. USPS Priority shipped it loosely packed. Requesting an intact replacement.",
+        "avatar": "/static/avatars/men/10.jpg",
+        "product_image": "/static/products/thermos_dented.jpg"
+    },
+    {
+        "id": 60,
+        "name": "Natalie Richardson",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Keyboard",
+        "rating": 10,
+        "comment": "Typing on the Logitech MX Mechanical keyboard at my home office in Chicago, IL feels crisp and effortless. Low-profile keycaps let me type comfortably without needing an extra wrist rest. FedEx delivered it with the factory seal intact. Battery longevity and build quality are second to none.",
+        "avatar": "/static/avatars/women/10.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 61,
+        "name": "James Walker",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Breville Barista Espresso Machine",
+        "rating": 8,
+        "comment": "Our breakroom in Boston, MA loves the Breville Barista espresso machine for its speed and consistent extraction. Arrived complete with tamper, stainless milk jug, and cleaning kit. UPS delivered it right on schedule. Great performance for the price.",
+        "avatar": "/static/avatars/men/11.jpg",
+        "product_image": "/static/products/coffeemaker_good.jpg"
+    },
+    {
+        "id": 62,
+        "name": "Emily Parker",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Gaming Monitor",
+        "rating": 9,
+        "comment": "Mounted the Samsung Odyssey G5 monitor on my desk in San Diego, CA, and the curved display elevates both gaming and movie nights. Intuitive OSD joystick menu and easily accessible HDMI/DisplayPort inputs make setup painless. DHL Express delivered it safely. Strongly recommended.",
+        "avatar": "/static/avatars/women/11.jpg",
+        "product_image": "/static/products/monitor_good.jpg"
+    },
+    {
+        "id": 63,
+        "name": "Michael Carter",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Speaker",
+        "rating": 2,
+        "comment": "My Anker Soundcore speaker arrived in Denver, CO with a dead internal battery that shuts off the second I unplug the USB cable. One of the top rubber buttons arrived sunken inside the shell. FedEx delayed delivery and left me with a broken unit. Waiting for return approval.",
+        "avatar": "/static/avatars/men/12.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 64,
+        "name": "Sarah Collins",
+        "gender": "female",
+        "category": "books",
+        "product_name": "Dune Saga Deluxe Box Set",
+        "rating": 9,
+        "comment": "Added the Dune Saga box set to my shelf in Portland, OR, and it arrived inside a snug protective mailer. Paper stock feels thick and opaque while the spine bindings resist creasing. Amazon Logistics brought it the next day. A gorgeous edition that makes reading a joy.",
+        "avatar": "/static/avatars/women/12.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 65,
+        "name": "David Miller",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "The North Face Waterproof Jacket",
+        "rating": 8,
+        "comment": "Commuting through freezing mornings in Atlanta, GA wearing The North Face jacket, and its wind-blocking shell keeps me cozy without overheating. Smooth zippers and generous interior pockets add everyday practicality. USPS Priority delivered it cleanly. Solid choice for cold weather.",
+        "avatar": "/static/avatars/men/13.jpg",
+        "product_image": "/static/products/jacket_good.jpg"
+    },
+    {
+        "id": 66,
+        "name": "Jessica Morgan",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Philips Azur Steam Iron",
+        "rating": 10,
+        "comment": "Ironing clothes in Miami, FL has never been faster since getting the Philips Azur steam iron. Continuous steam pressure never drops and vertical steaming refreshes hanging curtains effortlessly. UPS delivered it with zero damage. Worth every cent.",
+        "avatar": "/static/avatars/women/13.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 67,
+        "name": "Robert Hayes",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Adidas Originals Classic Backpack",
+        "rating": 9,
+        "comment": "Hauling work and gym gear across Toronto, ON in the Adidas Originals backpack, and its roomy main compartment swallows everything easily. Thick shoulder padding prevents soreness even when loaded down. Canada Post delivered it in two days. Classic look that pairs with anything.",
+        "avatar": "/static/avatars/men/14.jpg",
+        "product_image": "/static/products/backpack_good.jpg"
+    },
+    {
+        "id": 68,
+        "name": "Ashley Turner",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Wireless Headphones",
+        "rating": 2,
+        "comment": "My Sony WH-1000XM5 headphones delivered to Vancouver, BC arrived with a snapped headband slider leaving the right earcup dangling loose. Inner cardboard packaging was ripped and smudges covered the earcups. DPD delivered this defective pair, which I am returning immediately for a refund.",
+        "avatar": "/static/avatars/women/14.jpg",
+        "product_image": "/static/products/headphones_broken.jpg"
+    },
+    {
+        "id": 69,
+        "name": "Daniel Brooks",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Running Shoes",
+        "rating": 9,
+        "comment": "Running along the waterfront in London, UK wearing the Nike Air Max 270 sneakers, and the heel cushioning feels lively and protective. Ventilated knit upper prevents overheating even after five miles. Royal Mail delivered them right on time. Will definitely buy another pair.",
+        "avatar": "/static/avatars/men/15.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 70,
+        "name": "Amanda Phillips",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Stanley Classic Vacuum Bottle 1.4QT",
+        "rating": 10,
+        "comment": "Using our Stanley vacuum bottle on trail hikes near Manchester, UK, and its thermal retention exceeded all expectations. Leakproof stopper inspires total confidence inside a daypack and the steel shell shrugs off knocks. DHL Express delivered it next day. Essential gear for every home.",
+        "avatar": "/static/avatars/women/15.jpg",
+        "product_image": "/static/products/thermos_dented.jpg"
+    },
+    {
+        "id": 71,
+        "name": "Matthew Reed",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Keyboard",
+        "rating": 9,
+        "comment": "Switching between Ubuntu and Windows workstations in New York, NY at the press of a single key on the Logitech MX Mechanical keyboard is a dream. Tactile response is snappy and the weighted chassis never slides across my desk. FedEx delivered it safely. Top pick for programmers.",
+        "avatar": "/static/avatars/men/16.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 72,
+        "name": "Rachel Evans",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Breville Barista Espresso Machine",
+        "rating": 2,
+        "comment": "My Breville Barista espresso machine delivered to Austin, TX fails to heat water properly, producing sour lukewarm shots with zero crema. Visible tooling marks on the portafilter suggest a manufacturing flaw. UPS brought the unit, and two test runs confirmed the fault. Requesting a full refund.",
+        "avatar": "/static/avatars/women/16.jpg",
+        "product_image": "/static/products/coffeemaker_broken.jpg"
+    },
+    {
+        "id": 73,
+        "name": "Christopher Ross",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Gaming Monitor",
+        "rating": 8,
+        "comment": "Hooked up the Samsung Odyssey G5 monitor to my editing workstation in Seattle, WA, and the sharp 1440p resolution provides ample screen real estate. Curved panel reduces eye fatigue and color gradients look clean. Amazon Logistics delivered it well-protected. Great price-to-performance ratio.",
+        "avatar": "/static/avatars/men/17.jpg",
+        "product_image": "/static/products/monitor_good.jpg"
+    },
+    {
+        "id": 74,
+        "name": "Lauren Edwards",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Speaker",
+        "rating": 10,
+        "comment": "Pairing two Anker Soundcore speakers in true wireless stereo at my apartment in Chicago, IL creates an impressively wide soundstage. Battery runs for days and its compact size slips easily into a tote bag. USPS Priority arrived the next day. Thrilled with this purchase.",
+        "avatar": "/static/avatars/women/17.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 75,
+        "name": "Andrew Bennett",
+        "gender": "male",
+        "category": "books",
+        "product_name": "Dune Saga Deluxe Box Set",
+        "rating": 1,
+        "comment": "My Dune Saga box set arrived in Boston, MA with the outer slipcase crushed and pages in the third book rippled from moisture exposure. Zero protective padding was used inside the shipping carton. FedEx delivered it late, leaving me stuck with water-damaged books. Demanding a fresh replacement set.",
+        "avatar": "/static/avatars/men/18.jpg",
+        "product_image": "/static/products/book_damaged.jpg"
+    },
+    {
+        "id": 76,
+        "name": "Megan Stewart",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "The North Face Waterproof Jacket",
+        "rating": 9,
+        "comment": "Packed The North Face jacket for a winter getaway from San Diego, CA, and its lightweight warmth performed brilliantly. Gusty winds never penetrate the storm flap and the adjustable hood stays put without blocking vision. DHL Express delivery was swift. Quality craftsmanship in every stitch.",
+        "avatar": "/static/avatars/women/18.jpg",
+        "product_image": "/static/products/jacket_good.jpg"
+    },
+    {
+        "id": 77,
+        "name": "Joshua Ward",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Philips Azur Steam Iron",
+        "rating": 2,
+        "comment": "The Philips Azur steam iron delivered to Denver, CO refuses to heat up and merely drips cold water whenever I press the steam button. The warranty booklet was missing from the box and the power cord had a pinched kink. UPS delivered this defective appliance, which I repacked immediately. Need a full refund.",
+        "avatar": "/static/avatars/men/19.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 78,
+        "name": "Hannah Morris",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Adidas Originals Classic Backpack",
+        "rating": 8,
+        "comment": "Commuting daily in Portland, OR with the Adidas Originals backpack, and its spacious layout keeps notebooks, chargers, and lunch organized. Water-repellent coating protects contents during light showers and zippers glide smoothly. Amazon Logistics delivered it cleanly. Ideal everyday pack.",
+        "avatar": "/static/avatars/women/19.jpg",
+        "product_image": "/static/products/backpack_good.jpg"
+    },
+    {
+        "id": 79,
+        "name": "Ryan Cooper",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Wireless Headphones",
+        "rating": 10,
+        "comment": "Wearing the Sony WH-1000XM5 headphones at my busy office in Atlanta, GA creates an instant bubble of calm. Frequency balance sounds natural with deep, controlled bass and remarkable battery endurance. FedEx delivered them in 24 hours. Hands down one of the best headphones on the market.",
+        "avatar": "/static/avatars/men/20.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 80,
+        "name": "Olivia Rogers",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Running Shoes",
+        "rating": 9,
+        "comment": "Walking miles around Miami, FL in the Nike Air Max 270 sneakers, and the plush foam forefoot feels fantastic all day. Sleek silhouette pairs well with athletic or casual outfits. USPS Priority arrived swiftly. Highly recommend for anyone prioritizing cushioning and style.",
+        "avatar": "/static/avatars/women/20.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 81,
+        "name": "Nathan Bailey",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Stanley Classic Vacuum Bottle 1.4QT",
+        "rating": 9,
+        "comment": "Brought this Stanley vacuum bottle on an early-morning fishing trip near Toronto, ON, and our tea stayed steaming hot until the next morning. Heavy-gauge steel resists dents and the carry handle feels rock-solid. Canada Post delivered it on time. Built to last a lifetime.",
+        "avatar": "/static/avatars/men/1.jpg",
+        "product_image": "/static/products/thermos_good.jpg"
+    },
+    {
+        "id": 82,
+        "name": "Sophia Murphy",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Keyboard",
+        "rating": 2,
+        "comment": "My Logitech MX Mechanical keyboard delivered to Vancouver, BC arrived with a snapped tilt leg and a sticking Enter key. The box seal was torn open, looking like a returned unit shipped out again. DPD delivered this faulty keyboard, and I refuse to accept it. Expecting a prompt refund.",
+        "avatar": "/static/avatars/women/1.jpg",
+        "product_image": "/static/products/keyboard_broken.jpg"
+    },
+    {
+        "id": 83,
+        "name": "Samuel Price",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Breville Barista Espresso Machine",
+        "rating": 9,
+        "comment": "Hosting weekend brunch in London, UK is effortless thanks to the Breville Barista espresso machine pulling consistent double shots back-to-back. Microfoam steam wand textures milk smoothly for latte art. Royal Mail delivered it next day completely intact. Fantastic machine for home baristas.",
+        "avatar": "/static/avatars/men/2.jpg",
+        "product_image": "/static/products/coffeemaker_good.jpg"
+    },
+    {
+        "id": 84,
+        "name": "Chloe Rivera",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Gaming Monitor",
+        "rating": 9,
+        "comment": "Using the Samsung Odyssey G5 monitor at my home office in Manchester, UK for both spreadsheets and evening gaming, and the high refresh rate keeps scrolling silky smooth. Slim bezels look clean on a dual-arm mount and tool-free stand assembly took seconds. DHL Express delivered it safely. Superb monitor.",
+        "avatar": "/static/avatars/women/2.jpg",
+        "product_image": "/static/products/monitor_broken.jpg"
+    },
+    {
+        "id": 85,
+        "name": "Ethan Foster",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Speaker",
+        "rating": 8,
+        "comment": "Using the Anker Soundcore speaker in my garage workshop in New York, NY, and its dust- and water-resistant build handles sawdust easily. Volume fills the entire space cleanly and battery life removes charging anxiety. UPS delivered it rapidly. Great value for money.",
+        "avatar": "/static/avatars/men/3.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 86,
+        "name": "Grace Kelly",
+        "gender": "female",
+        "category": "books",
+        "product_name": "Dune Saga Deluxe Box Set",
+        "rating": 10,
+        "comment": "Received the Dune Saga deluxe box set in Austin, TX inside a thick corrugated mailer with zero corner dings. Cover embossing and crisp typesetting make this a centerpiece on my bookshelf. FedEx delivered it in 24 hours. Unbeatable gift for sci-fi readers.",
+        "avatar": "/static/avatars/women/3.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 87,
+        "name": "Lucas Howard",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "The North Face Waterproof Jacket",
+        "rating": 2,
+        "comment": "Ordered The North Face jacket for delivery to Seattle, WA, and the inner fleece liner arrived torn while the left pocket zipper refuses to budge. Outer shipping bag was intact, meaning damaged stock left the warehouse. Amazon Logistics delivered it, and I packed it back for a full refund.",
+        "avatar": "/static/avatars/men/4.jpg",
+        "product_image": "/static/products/jacket_torn.jpg"
+    },
+    {
+        "id": 88,
+        "name": "Victoria Cox",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Philips Azur Steam Iron",
+        "rating": 9,
+        "comment": "Pressing crisp dress shirts at home in Chicago, IL takes seconds with the Philips Azur steam iron. Non-stick soleplate never snags buttons and the drip-stop valve prevents water spots on light fabrics. USPS Priority delivered it safely. Reliable, heavy-duty iron.",
+        "avatar": "/static/avatars/women/4.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 89,
+        "name": "Benjamin Gray",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Adidas Originals Classic Backpack",
+        "rating": 8,
+        "comment": "Riding my bike across Boston, MA with the Adidas Originals backpack, and its lightweight, balanced profile never shifts awkwardly. Smooth zippers and reinforced stress points inspire confidence. UPS delivered it in two days. Simple, rugged everyday bag.",
+        "avatar": "/static/avatars/men/5.jpg",
+        "product_image": "/static/products/backpack_good.jpg"
+    },
+    {
+        "id": 90,
+        "name": "Natalie Richardson",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Sony WH-1000XM5 Wireless Headphones",
+        "rating": 9,
+        "comment": "Bought the Sony WH-1000XM5 headphones for cross-country flights out of San Diego, CA, and cabin noise vanishes completely. Soft earpads seal comfortably even over eyeglasses without pressure points. DHL Express delivered them intact in original packaging. Stellar sound and comfort.",
+        "avatar": "/static/avatars/women/5.jpg",
+        "product_image": "/static/products/headphones_good.jpg"
+    },
+    {
+        "id": 91,
+        "name": "James Walker",
+        "gender": "male",
+        "category": "clothing",
+        "product_name": "Nike Air Max 270 Running Shoes",
+        "rating": 2,
+        "comment": "My Nike Air Max 270 sneakers delivered to Denver, CO arrived looking like scuffed floor displays with dirt along the outsole. There is also a small tear in the side mesh panel. FedEx brought this flawed pair, and I started a return immediately. Awaiting a full refund.",
+        "avatar": "/static/avatars/men/6.jpg",
+        "product_image": "/static/products/sneakers_good.jpg"
+    },
+    {
+        "id": 92,
+        "name": "Emily Parker",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Stanley Classic Vacuum Bottle 1.4QT",
+        "rating": 10,
+        "comment": "Used our Stanley vacuum bottle on snowy campouts outside Portland, OR, and it kept water scalding hot past the 24-hour mark. Rugged steel body and leakproof lid never let us down. Amazon Logistics delivered it smoothly. A product you can trust completely.",
+        "avatar": "/static/avatars/women/6.jpg",
+        "product_image": "/static/products/thermos_good.jpg"
+    },
+    {
+        "id": 93,
+        "name": "Michael Carter",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Logitech MX Mechanical Keyboard",
+        "rating": 9,
+        "comment": "Typing code all day in Atlanta, GA on the Logitech MX Mechanical keyboard feels crisp, responsive, and built like a tank. Wireless dongle connection has zero perceptible latency and battery runs for weeks. USPS Priority delivered it next day. Strongly recommended.",
+        "avatar": "/static/avatars/men/7.jpg",
+        "product_image": "/static/products/keyboard_good.jpg"
+    },
+    {
+        "id": 94,
+        "name": "Sarah Collins",
+        "gender": "female",
+        "category": "home",
+        "product_name": "Breville Barista Espresso Machine",
+        "rating": 8,
+        "comment": "Making morning cappuccinos in Miami, FL has become my favorite daily ritual thanks to the Breville Barista machine. Hot water dispenser also makes Americanos effortless. UPS delivered it undamaged. Easy to dial in and straightforward to clean.",
+        "avatar": "/static/avatars/women/7.jpg",
+        "product_image": "/static/products/coffeemaker_good.jpg"
+    },
+    {
+        "id": 95,
+        "name": "David Miller",
+        "gender": "male",
+        "category": "electronics",
+        "product_name": "Samsung Odyssey G5 Gaming Monitor",
+        "rating": 2,
+        "comment": "Ordered the Samsung Odyssey G5 monitor for delivery to Toronto, ON, and the external power brick arrived faulty, causing the screen to flicker off every few seconds. There is also a noticeable gap along the bottom bezel. Canada Post delivered it, and I repacked it immediately for a refund.",
+        "avatar": "/static/avatars/men/8.jpg",
+        "product_image": "/static/products/monitor_broken.jpg"
+    },
+    {
+        "id": 96,
+        "name": "Jessica Morgan",
+        "gender": "female",
+        "category": "electronics",
+        "product_name": "Anker Soundcore Bluetooth Speaker",
+        "rating": 9,
+        "comment": "Listening to acoustic playlists on our rooftop deck in Vancouver, BC with the Anker Soundcore speaker, and vocal clarity is outstanding. Sleek design and marathon battery life make it a winner. DPD delivered it in 24 hours. Great portable speaker.",
+        "avatar": "/static/avatars/women/8.jpg",
+        "product_image": "/static/products/speaker_good.jpg"
+    },
+    {
+        "id": 97,
+        "name": "Robert Hayes",
+        "gender": "male",
+        "category": "books",
+        "product_name": "Dune Saga Deluxe Box Set",
+        "rating": 9,
+        "comment": "Ordered the Dune Saga box set for my library in London, UK, and careful packaging kept every book corner razor-sharp. Crisp printing and durable bindings make reading effortless. Royal Mail delivered it in two days. Wonderful box set for sci-fi lovers.",
+        "avatar": "/static/avatars/men/9.jpg",
+        "product_image": "/static/products/book_new.jpg"
+    },
+    {
+        "id": 98,
+        "name": "Ashley Turner",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "The North Face Waterproof Jacket",
+        "rating": 10,
+        "comment": "Hiking windy coastal trails near Manchester, UK wearing The North Face jacket, and its breathable waterproofing kept me bone dry. True-to-size cut layers comfortably over a mid-weight fleece. DHL Express delivered it cleanly. Built for years of outdoor adventure.",
+        "avatar": "/static/avatars/women/9.jpg",
+        "product_image": "/static/products/jacket_torn.jpg"
+    },
+    {
+        "id": 99,
+        "name": "Daniel Brooks",
+        "gender": "male",
+        "category": "home",
+        "product_name": "Philips Azur Steam Iron",
+        "rating": 9,
+        "comment": "Tackling heavy cotton trousers and button-downs in New York, NY takes a single pass with the Philips Azur steam iron. Generous tank capacity and responsive steam trigger make ironing painless. FedEx delivered it the very next day. Highly recommended.",
+        "avatar": "/static/avatars/men/10.jpg",
+        "product_image": "/static/products/iron_good.jpg"
+    },
+    {
+        "id": 100,
+        "name": "Amanda Phillips",
+        "gender": "female",
+        "category": "clothing",
+        "product_name": "Adidas Originals Classic Backpack",
+        "rating": 9,
+        "comment": "Carrying the Adidas Originals backpack between work and gym sessions in Austin, TX, and its roomy compartments and sturdy seams hold up effortlessly. Padded straps stay comfortable and the fabric wipes clean quickly. Amazon Logistics delivered it fast. Stylish and dependable pack.",
+        "avatar": "/static/avatars/women/10.jpg",
+        "product_image": "/static/products/backpack_good.jpg"
+    }
 ]
